@@ -1,0 +1,4041 @@
+{
+  "SWEEPING_BEAM": {
+    "score": 28,
+    "elo": 1466.9,
+    "picks": 93186,
+    "wins": 27006,
+    "win_rate": 29.0
+  },
+  "IRON_WAVE": {
+    "score": 35,
+    "elo": 1482.7,
+    "picks": 119653,
+    "wins": 37288,
+    "win_rate": 31.2
+  },
+  "STORM_OF_STEEL": {
+    "score": 88,
+    "elo": 1698.5,
+    "picks": 58429,
+    "wins": 27502,
+    "win_rate": 47.1
+  },
+  "DEFILE": {
+    "score": 29,
+    "elo": 1428.7,
+    "picks": 78410,
+    "wins": 23109,
+    "win_rate": 29.5
+  },
+  "GLOW": {
+    "score": 57,
+    "elo": 1662.9,
+    "picks": 215609,
+    "wins": 81521,
+    "win_rate": 37.8
+  },
+  "BLADE_DANCE": {
+    "score": 57,
+    "elo": 1704.5,
+    "picks": 253278,
+    "wins": 95696,
+    "win_rate": 37.8
+  },
+  "CALCULATED_GAMBLE": {
+    "score": 84,
+    "elo": 1738.4,
+    "picks": 134734,
+    "wins": 61818,
+    "win_rate": 45.9
+  },
+  "CHARGE_BATTERY": {
+    "score": 39,
+    "elo": 1694.7,
+    "picks": 240509,
+    "wins": 77542,
+    "win_rate": 32.2
+  },
+  "ESCAPE_PLAN": {
+    "score": 78,
+    "elo": 1742.9,
+    "picks": 134393,
+    "wins": 59119,
+    "win_rate": 44.0
+  },
+  "SEVERANCE": {
+    "score": 56,
+    "elo": 1556.2,
+    "picks": 60501,
+    "wins": 22700,
+    "win_rate": 37.5
+  },
+  "UP_MY_SLEEVE": {
+    "score": 64,
+    "elo": 1704.8,
+    "picks": 123149,
+    "wins": 49088,
+    "win_rate": 39.9
+  },
+  "GLACIER": {
+    "score": 59,
+    "elo": 1732.5,
+    "picks": 107479,
+    "wins": 41395,
+    "win_rate": 38.5
+  },
+  "STAMPEDE": {
+    "score": 49,
+    "elo": 1618.9,
+    "picks": 127215,
+    "wins": 45027,
+    "win_rate": 35.4
+  },
+  "METEOR_STRIKE": {
+    "score": 76,
+    "elo": 1527.1,
+    "picks": 24574,
+    "wins": 10678,
+    "win_rate": 43.5
+  },
+  "ACCELERANT": {
+    "score": 81,
+    "elo": 1714.4,
+    "picks": 82636,
+    "wins": 37233,
+    "win_rate": 45.1
+  },
+  "TACTICIAN": {
+    "score": 73,
+    "elo": 1677.8,
+    "picks": 112094,
+    "wins": 47575,
+    "win_rate": 42.4
+  },
+  "MONOLOGUE": {
+    "score": 55,
+    "elo": 1518.1,
+    "picks": 46648,
+    "wins": 17346,
+    "win_rate": 37.2
+  },
+  "THRASH": {
+    "score": 73,
+    "elo": 1689.9,
+    "picks": 63547,
+    "wins": 27091,
+    "win_rate": 42.6
+  },
+  "HELLRAISER": {
+    "score": 63,
+    "elo": 1743.6,
+    "picks": 66343,
+    "wins": 26207,
+    "win_rate": 39.5
+  },
+  "FORGOTTEN_RITUAL": {
+    "score": 71,
+    "elo": 1596.9,
+    "picks": 86456,
+    "wins": 36322,
+    "win_rate": 42.0
+  },
+  "BUNDLE_OF_JOY": {
+    "score": 86,
+    "elo": 1618.9,
+    "picks": 35388,
+    "wins": 16454,
+    "win_rate": 46.5
+  },
+  "SEEKER_STRIKE": {
+    "score": 77,
+    "elo": 1220.6,
+    "picks": 19678,
+    "wins": 8598,
+    "win_rate": 43.7
+  },
+  "DEMON_FORM": {
+    "score": 74,
+    "elo": 1787.3,
+    "picks": 78221,
+    "wins": 33535,
+    "win_rate": 42.9
+  },
+  "NO_ESCAPE": {
+    "score": 57,
+    "elo": 1716.1,
+    "picks": 98487,
+    "wins": 37143,
+    "win_rate": 37.7
+  },
+  "BULWARK": {
+    "score": 62,
+    "elo": 1771.0,
+    "picks": 118532,
+    "wins": 46525,
+    "win_rate": 39.3
+  },
+  "ACROBATICS": {
+    "score": 77,
+    "elo": 1774.4,
+    "picks": 183429,
+    "wins": 80116,
+    "win_rate": 43.7
+  },
+  "SUBROUTINE": {
+    "score": 65,
+    "elo": 1701.4,
+    "picks": 116341,
+    "wins": 46727,
+    "win_rate": 40.2
+  },
+  "GUARDS": {
+    "score": 91,
+    "elo": 1680.0,
+    "picks": 45024,
+    "wins": 21611,
+    "win_rate": 48.0
+  },
+  "SIC_EM": {
+    "score": 43,
+    "elo": 1565.6,
+    "picks": 61704,
+    "wins": 20765,
+    "win_rate": 33.7
+  },
+  "BLUDGEON": {
+    "score": 39,
+    "elo": 1562.6,
+    "picks": 77262,
+    "wins": 25092,
+    "win_rate": 32.5
+  },
+  "CLEANSE": {
+    "score": 69,
+    "elo": 1564.8,
+    "picks": 61149,
+    "wins": 25254,
+    "win_rate": 41.3
+  },
+  "AUTOMATION": {
+    "score": 93,
+    "elo": 1429.1,
+    "picks": 49539,
+    "wins": 24018,
+    "win_rate": 48.5
+  },
+  "FINESSE": {
+    "score": 90,
+    "elo": 1496.2,
+    "picks": 70946,
+    "wins": 33926,
+    "win_rate": 47.8
+  },
+  "DOUBLE_ENERGY": {
+    "score": 58,
+    "elo": 1674.0,
+    "picks": 84315,
+    "wins": 32143,
+    "win_rate": 38.1
+  },
+  "CRASH_LANDING": {
+    "score": 67,
+    "elo": 1582.5,
+    "picks": 29890,
+    "wins": 12186,
+    "win_rate": 40.8
+  },
+  "GRAVE_WARDEN": {
+    "score": 52,
+    "elo": 1702.5,
+    "picks": 248758,
+    "wins": 90537,
+    "win_rate": 36.4
+  },
+  "SCULPTING_STRIKE": {
+    "score": 50,
+    "elo": 1384.9,
+    "picks": 45602,
+    "wins": 16216,
+    "win_rate": 35.6
+  },
+  "VOLTAIC": {
+    "score": 70,
+    "elo": 1751.5,
+    "picks": 56168,
+    "wins": 23332,
+    "win_rate": 41.5
+  },
+  "PULL_AGGRO": {
+    "score": 39,
+    "elo": 1514.3,
+    "picks": 128050,
+    "wins": 41455,
+    "win_rate": 32.4
+  },
+  "SLICE": {
+    "score": 38,
+    "elo": 1431.0,
+    "picks": 95374,
+    "wins": 30447,
+    "win_rate": 31.9
+  },
+  "SPLASH": {
+    "score": 77,
+    "elo": 1394.7,
+    "picks": 40037,
+    "wins": 17567,
+    "win_rate": 43.9
+  },
+  "SEANCE": {
+    "score": 94,
+    "elo": 1696.6,
+    "picks": 47195,
+    "wins": 23094,
+    "win_rate": 48.9
+  },
+  "SCRAWL": {
+    "score": 100,
+    "elo": 1176.9,
+    "picks": 16026,
+    "wins": 10474,
+    "win_rate": 65.4
+  },
+  "GUNK_UP": {
+    "score": 35,
+    "elo": 1459.2,
+    "picks": 81730,
+    "wins": 25365,
+    "win_rate": 31.0
+  },
+  "BORROWED_TIME": {
+    "score": 79,
+    "elo": 1694.0,
+    "picks": 98379,
+    "wins": 43645,
+    "win_rate": 44.4
+  },
+  "BUFFER": {
+    "score": 89,
+    "elo": 1748.4,
+    "picks": 50322,
+    "wins": 23911,
+    "win_rate": 47.5
+  },
+  "COOLANT": {
+    "score": 78,
+    "elo": 1662.8,
+    "picks": 37524,
+    "wins": 16543,
+    "win_rate": 44.1
+  },
+  "PRODUCTION": {
+    "score": 84,
+    "elo": 1514.7,
+    "picks": 74928,
+    "wins": 34405,
+    "win_rate": 45.9
+  },
+  "SHARED_FATE": {
+    "score": 100,
+    "elo": 1617.1,
+    "picks": 34308,
+    "wins": 17994,
+    "win_rate": 52.4
+  },
+  "BIG_BANG": {
+    "score": 100,
+    "elo": 2000.5,
+    "picks": 100643,
+    "wins": 51780,
+    "win_rate": 51.4
+  },
+  "GOLD_AXE": {
+    "score": 100,
+    "elo": 1351.4,
+    "picks": 30684,
+    "wins": 17346,
+    "win_rate": 56.5
+  },
+  "ULTIMATE_STRIKE": {
+    "score": 65,
+    "elo": 1206.8,
+    "picks": 112053,
+    "wins": 45126,
+    "win_rate": 40.3
+  },
+  "DISCOVERY": {
+    "score": 75,
+    "elo": 1436.0,
+    "picks": 51273,
+    "wins": 22194,
+    "win_rate": 43.3
+  },
+  "CINDER": {
+    "score": 17,
+    "elo": 1293.7,
+    "picks": 46371,
+    "wins": 11903,
+    "win_rate": 25.7
+  },
+  "CELESTIAL_MIGHT": {
+    "score": 30,
+    "elo": 1334.2,
+    "picks": 54963,
+    "wins": 16247,
+    "win_rate": 29.6
+  },
+  "BRAND": {
+    "score": 78,
+    "elo": 1741.7,
+    "picks": 69384,
+    "wins": 30530,
+    "win_rate": 44.0
+  },
+  "SHADOW_STEP": {
+    "score": 82,
+    "elo": 1659.5,
+    "picks": 49957,
+    "wins": 22635,
+    "win_rate": 45.3
+  },
+  "END_OF_DAYS": {
+    "score": 65,
+    "elo": 1758.1,
+    "picks": 59432,
+    "wins": 23907,
+    "win_rate": 40.2
+  },
+  "SHOCKWAVE": {
+    "score": 90,
+    "elo": 1378.8,
+    "picks": 42189,
+    "wins": 20141,
+    "win_rate": 47.7
+  },
+  "ASHEN_STRIKE": {
+    "score": 62,
+    "elo": 1578.0,
+    "picks": 76878,
+    "wins": 30234,
+    "win_rate": 39.3
+  },
+  "DEBILITATE": {
+    "score": 93,
+    "elo": 1666.1,
+    "picks": 91900,
+    "wins": 44579,
+    "win_rate": 48.5
+  },
+  "HUDDLE_UP": {
+    "score": 100,
+    "elo": 1434.2,
+    "picks": 24073,
+    "wins": 14233,
+    "win_rate": 59.1
+  },
+  "SUPERMASSIVE": {
+    "score": 68,
+    "elo": 1500.9,
+    "picks": 39224,
+    "wins": 16055,
+    "win_rate": 40.9
+  },
+  "PANACHE": {
+    "score": 86,
+    "elo": 1385.9,
+    "picks": 43902,
+    "wins": 20383,
+    "win_rate": 46.4
+  },
+  "LIGHTNING_ROD": {
+    "score": 32,
+    "elo": 1631.8,
+    "picks": 194602,
+    "wins": 59148,
+    "win_rate": 30.4
+  },
+  "RESTLESSNESS": {
+    "score": 83,
+    "elo": 1266.1,
+    "picks": 22430,
+    "wins": 10231,
+    "win_rate": 45.6
+  },
+  "CLOAK_AND_DAGGER": {
+    "score": 57,
+    "elo": 1675.8,
+    "picks": 244904,
+    "wins": 92720,
+    "win_rate": 37.9
+  },
+  "NECRO_MASTERY": {
+    "score": 76,
+    "elo": 1746.4,
+    "picks": 53430,
+    "wins": 23173,
+    "win_rate": 43.4
+  },
+  "CONFLAGRATION": {
+    "score": 73,
+    "elo": 1721.7,
+    "picks": 67103,
+    "wins": 28500,
+    "win_rate": 42.5
+  },
+  "BELIEVE_IN_YOU": {
+    "score": 100,
+    "elo": 1598.8,
+    "picks": 48136,
+    "wins": 24691,
+    "win_rate": 51.3
+  },
+  "REAP": {
+    "score": 31,
+    "elo": 1402.9,
+    "picks": 74900,
+    "wins": 22554,
+    "win_rate": 30.1
+  },
+  "STRATAGEM": {
+    "score": 81,
+    "elo": 1296.9,
+    "picks": 22619,
+    "wins": 10193,
+    "win_rate": 45.1
+  },
+  "LIFT": {
+    "score": 91,
+    "elo": 1323.3,
+    "picks": 14089,
+    "wins": 6767,
+    "win_rate": 48.0
+  },
+  "KNOCKDOWN": {
+    "score": 100,
+    "elo": 1366.2,
+    "picks": 11878,
+    "wins": 8300,
+    "win_rate": 69.9
+  },
+  "HELIX_DRILL": {
+    "score": 80,
+    "elo": 1636.1,
+    "picks": 26543,
+    "wins": 11879,
+    "win_rate": 44.8
+  },
+  "PROLONG": {
+    "score": 85,
+    "elo": 1377.9,
+    "picks": 40707,
+    "wins": 18794,
+    "win_rate": 46.2
+  },
+  "MURDER": {
+    "score": 79,
+    "elo": 1566.7,
+    "picks": 40616,
+    "wins": 18069,
+    "win_rate": 44.5
+  },
+  "INVOKE": {
+    "score": 55,
+    "elo": 1648.3,
+    "picks": 212469,
+    "wins": 78740,
+    "win_rate": 37.1
+  },
+  "MACHINE_LEARNING": {
+    "score": 92,
+    "elo": 1853.0,
+    "picks": 69148,
+    "wins": 33386,
+    "win_rate": 48.3
+  },
+  "PURITY": {
+    "score": 98,
+    "elo": 1302.0,
+    "picks": 26163,
+    "wins": 13120,
+    "win_rate": 50.1
+  },
+  "TANK": {
+    "score": 100,
+    "elo": 1441.3,
+    "picks": 8752,
+    "wins": 4899,
+    "win_rate": 56.0
+  },
+  "THRUMMING_HATCHET": {
+    "score": 47,
+    "elo": 1198.2,
+    "picks": 19945,
+    "wins": 6906,
+    "win_rate": 34.6
+  },
+  "RALLY": {
+    "score": 100,
+    "elo": 1417.8,
+    "picks": 16114,
+    "wins": 10368,
+    "win_rate": 64.3
+  },
+  "CATASTROPHE": {
+    "score": 81,
+    "elo": 1246.7,
+    "picks": 20970,
+    "wins": 9457,
+    "win_rate": 45.1
+  },
+  "CONCOCT": {
+    "score": 100,
+    "elo": 1706.5,
+    "picks": 14259,
+    "wins": 7869,
+    "win_rate": 55.2
+  },
+  "STORM": {
+    "score": 59,
+    "elo": 1634.9,
+    "picks": 89457,
+    "wins": 34328,
+    "win_rate": 38.4
+  },
+  "THUNDERCLAP": {
+    "score": 38,
+    "elo": 1530.7,
+    "picks": 160632,
+    "wins": 51313,
+    "win_rate": 31.9
+  },
+  "CHARGE": {
+    "score": 63,
+    "elo": 1670.9,
+    "picks": 91002,
+    "wins": 36073,
+    "win_rate": 39.6
+  },
+  "ABRASIVE": {
+    "score": 94,
+    "elo": 1823.5,
+    "picks": 79823,
+    "wins": 38942,
+    "win_rate": 48.8
+  },
+  "NEUROSURGE": {
+    "score": 100,
+    "elo": 1816.5,
+    "picks": 63522,
+    "wins": 34163,
+    "win_rate": 53.8
+  },
+  "HYPERBEAM": {
+    "score": 53,
+    "elo": 1506.9,
+    "picks": 22161,
+    "wins": 8094,
+    "win_rate": 36.5
+  },
+  "DEATH_MARCH": {
+    "score": 57,
+    "elo": 1462.3,
+    "picks": 39142,
+    "wins": 14823,
+    "win_rate": 37.9
+  },
+  "ITERATION": {
+    "score": 73,
+    "elo": 1553.4,
+    "picks": 72403,
+    "wins": 30896,
+    "win_rate": 42.7
+  },
+  "VOLLEY": {
+    "score": 62,
+    "elo": 1197.0,
+    "picks": 17803,
+    "wins": 6968,
+    "win_rate": 39.1
+  },
+  "IMPERVIOUS": {
+    "score": 90,
+    "elo": 1736.5,
+    "picks": 65652,
+    "wins": 31353,
+    "win_rate": 47.8
+  },
+  "BREAKTHROUGH": {
+    "score": 25,
+    "elo": 1493.6,
+    "picks": 142343,
+    "wins": 40295,
+    "win_rate": 28.3
+  },
+  "REAPER_FORM": {
+    "score": 79,
+    "elo": 1801.1,
+    "picks": 64263,
+    "wins": 28610,
+    "win_rate": 44.5
+  },
+  "HIDDEN_CACHE": {
+    "score": 49,
+    "elo": 1656.0,
+    "picks": 217848,
+    "wins": 77068,
+    "win_rate": 35.4
+  },
+  "OMNISLICE": {
+    "score": 47,
+    "elo": 1338.3,
+    "picks": 37591,
+    "wins": 13077,
+    "win_rate": 34.8
+  },
+  "WELL_LAID_PLANS": {
+    "score": 75,
+    "elo": 1637.7,
+    "picks": 70878,
+    "wins": 30626,
+    "win_rate": 43.2
+  },
+  "TIMES_UP": {
+    "score": 84,
+    "elo": 1663.7,
+    "picks": 42682,
+    "wins": 19609,
+    "win_rate": 45.9
+  },
+  "IMITATION_LEARNING": {
+    "score": 100,
+    "elo": 1839.2,
+    "picks": 8618,
+    "wins": 5127,
+    "win_rate": 59.5
+  },
+  "LETHALITY": {
+    "score": 69,
+    "elo": 1731.2,
+    "picks": 135852,
+    "wins": 56027,
+    "win_rate": 41.2
+  },
+  "MOLTEN_FIST": {
+    "score": 50,
+    "elo": 1632.2,
+    "picks": 207565,
+    "wins": 74284,
+    "win_rate": 35.8
+  },
+  "TAG_TEAM": {
+    "score": 95,
+    "elo": 1334.1,
+    "picks": 14887,
+    "wins": 7330,
+    "win_rate": 49.2
+  },
+  "BEAT_DOWN": {
+    "score": 100,
+    "elo": 1097.3,
+    "picks": 9723,
+    "wins": 5460,
+    "win_rate": 56.2
+  },
+  "EXPERTISE": {
+    "score": 80,
+    "elo": 1484.5,
+    "picks": 50651,
+    "wins": 22581,
+    "win_rate": 44.6
+  },
+  "QUIVER": {
+    "score": 46,
+    "elo": 1820.9,
+    "picks": 17985,
+    "wins": 6193,
+    "win_rate": 34.4
+  },
+  "MOURNING_BLOW": {
+    "score": 39,
+    "elo": 1410.8,
+    "picks": 14788,
+    "wins": 4799,
+    "win_rate": 32.5
+  },
+  "CHO_BARBS": {
+    "score": 37,
+    "elo": 1625.0,
+    "picks": 41337,
+    "wins": 13162,
+    "win_rate": 31.8
+  },
+  "TRICK_SHOT": {
+    "score": 31,
+    "elo": 1401.1,
+    "picks": 6482,
+    "wins": 1937,
+    "win_rate": 29.9
+  },
+  "HIDDEN_ROOTS": {
+    "score": 50,
+    "elo": 1631.6,
+    "picks": 21458,
+    "wins": 7637,
+    "win_rate": 35.6
+  },
+  "ALL_IS_WELL": {
+    "score": 53,
+    "elo": 1431.2,
+    "picks": 9388,
+    "wins": 3446,
+    "win_rate": 36.7
+  },
+  "DREDGE": {
+    "score": 92,
+    "elo": 1576.5,
+    "picks": 61575,
+    "wins": 29714,
+    "win_rate": 48.3
+  },
+  "KI_REST": {
+    "score": 65,
+    "elo": 1617.6,
+    "picks": 16092,
+    "wins": 6472,
+    "win_rate": 40.2
+  },
+  "DEEP_STRETCH": {
+    "score": 38,
+    "elo": 1495.8,
+    "picks": 25258,
+    "wins": 8103,
+    "win_rate": 32.1
+  },
+  "WISP": {
+    "score": 56,
+    "elo": 1663.5,
+    "picks": 212851,
+    "wins": 79540,
+    "win_rate": 37.4
+  },
+  "BLUR": {
+    "score": 72,
+    "elo": 1713.9,
+    "picks": 125635,
+    "wins": 53058,
+    "win_rate": 42.2
+  },
+  "KI_WHIP": {
+    "score": 43,
+    "elo": 1641.7,
+    "picks": 41795,
+    "wins": 13969,
+    "win_rate": 33.4
+  },
+  "TWIN_SHOT": {
+    "score": 9,
+    "elo": 1438.9,
+    "picks": 4908,
+    "wins": 1142,
+    "win_rate": 23.3
+  },
+  "ARCHERY": {
+    "score": 48,
+    "elo": 1715.3,
+    "picks": 23115,
+    "wins": 8122,
+    "win_rate": 35.1
+  },
+  "WHISTLING_ARROWS": {
+    "score": 39,
+    "elo": 1560.1,
+    "picks": 12382,
+    "wins": 3999,
+    "win_rate": 32.3
+  },
+  "TURBO": {
+    "score": 54,
+    "elo": 1653.3,
+    "picks": 156842,
+    "wins": 57638,
+    "win_rate": 36.7
+  },
+  "MODDED": {
+    "score": 76,
+    "elo": 1844.8,
+    "picks": 73803,
+    "wins": 32019,
+    "win_rate": 43.4
+  },
+  "VIOLENT_CHORD": {
+    "score": 45,
+    "elo": 1543.4,
+    "picks": 15142,
+    "wins": 5176,
+    "win_rate": 34.2
+  },
+  "KI_CHANT": {
+    "score": 55,
+    "elo": 1425.5,
+    "picks": 18596,
+    "wins": 6906,
+    "win_rate": 37.1
+  },
+  "ENNUI": {
+    "score": 70,
+    "elo": 1620.0,
+    "picks": 3633,
+    "wins": 1513,
+    "win_rate": 41.6
+  },
+  "ARROW_STAB": {
+    "score": 28,
+    "elo": 1330.2,
+    "picks": 9994,
+    "wins": 2890,
+    "win_rate": 28.9
+  },
+  "GANG_UP": {
+    "score": 100,
+    "elo": 1430.8,
+    "picks": 24586,
+    "wins": 13237,
+    "win_rate": 53.8
+  },
+  "IGNITION": {
+    "score": 100,
+    "elo": 1716.4,
+    "picks": 28067,
+    "wins": 14434,
+    "win_rate": 51.4
+  },
+  "CALAMITY": {
+    "score": 100,
+    "elo": 1150.6,
+    "picks": 11104,
+    "wins": 6063,
+    "win_rate": 54.6
+  },
+  "GLITTERSTREAM": {
+    "score": 47,
+    "elo": 1518.5,
+    "picks": 125403,
+    "wins": 43609,
+    "win_rate": 34.8
+  },
+  "THE_BALL": {
+    "score": 99,
+    "elo": 1591.9,
+    "picks": 12540,
+    "wins": 6329,
+    "win_rate": 50.5
+  },
+  "MANGLE": {
+    "score": 87,
+    "elo": 1646.8,
+    "picks": 51101,
+    "wins": 23961,
+    "win_rate": 46.9
+  },
+  "COUNTDOWN": {
+    "score": 52,
+    "elo": 1662.9,
+    "picks": 104279,
+    "wins": 37851,
+    "win_rate": 36.3
+  },
+  "SHRUG_IT_OFF": {
+    "score": 50,
+    "elo": 1682.4,
+    "picks": 313118,
+    "wins": 111568,
+    "win_rate": 35.6
+  },
+  "UNMOVABLE": {
+    "score": 94,
+    "elo": 1823.1,
+    "picks": 79876,
+    "wins": 38929,
+    "win_rate": 48.7
+  },
+  "HAND_OF_GREED": {
+    "score": 68,
+    "elo": 1009.0,
+    "picks": 9409,
+    "wins": 3864,
+    "win_rate": 41.1
+  },
+  "SHADOW_SHIELD": {
+    "score": 44,
+    "elo": 1627.8,
+    "picks": 73960,
+    "wins": 24978,
+    "win_rate": 33.8
+  },
+  "SCOURGE": {
+    "score": 43,
+    "elo": 1568.2,
+    "picks": 137692,
+    "wins": 46409,
+    "win_rate": 33.7
+  },
+  "TAUNT": {
+    "score": 57,
+    "elo": 1712.7,
+    "picks": 195892,
+    "wins": 73758,
+    "win_rate": 37.7
+  },
+  "SOLAR_STRIKE": {
+    "score": 35,
+    "elo": 1510.4,
+    "picks": 121187,
+    "wins": 37774,
+    "win_rate": 31.2
+  },
+  "SWORD_BOOMERANG": {
+    "score": 44,
+    "elo": 1414.4,
+    "picks": 91190,
+    "wins": 30849,
+    "win_rate": 33.8
+  },
+  "COLLISION_COURSE": {
+    "score": 41,
+    "elo": 1436.4,
+    "picks": 82467,
+    "wins": 27089,
+    "win_rate": 32.8
+  },
+  "OVERCLOCK": {
+    "score": 73,
+    "elo": 1702.0,
+    "picks": 91738,
+    "wins": 39111,
+    "win_rate": 42.6
+  },
+  "SCRAPE": {
+    "score": 63,
+    "elo": 1491.3,
+    "picks": 48615,
+    "wins": 19310,
+    "win_rate": 39.7
+  },
+  "BOOST_AWAY": {
+    "score": 48,
+    "elo": 1579.9,
+    "picks": 152100,
+    "wins": 53382,
+    "win_rate": 35.1
+  },
+  "AFTERIMAGE": {
+    "score": 100,
+    "elo": 1938.2,
+    "picks": 104919,
+    "wins": 57910,
+    "win_rate": 55.2
+  },
+  "DANSE_MACABRE": {
+    "score": 77,
+    "elo": 1494.8,
+    "picks": 55725,
+    "wins": 24329,
+    "win_rate": 43.7
+  },
+  "BACKFLIP": {
+    "score": 66,
+    "elo": 1678.1,
+    "picks": 264661,
+    "wins": 107045,
+    "win_rate": 40.4
+  },
+  "LEG_SWEEP": {
+    "score": 68,
+    "elo": 1655.1,
+    "picks": 105440,
+    "wins": 43261,
+    "win_rate": 41.0
+  },
+  "MANIFEST_AUTHORITY": {
+    "score": 65,
+    "elo": 1650.5,
+    "picks": 78034,
+    "wins": 31307,
+    "win_rate": 40.1
+  },
+  "HIDDEN_DAGGERS": {
+    "score": 75,
+    "elo": 1788.3,
+    "picks": 120559,
+    "wins": 52007,
+    "win_rate": 43.1
+  },
+  "ETERNAL_ARMOR": {
+    "score": 100,
+    "elo": 1198.6,
+    "picks": 18839,
+    "wins": 10593,
+    "win_rate": 56.2
+  },
+  "OUTRAGE": {
+    "score": 88,
+    "elo": 1553.7,
+    "picks": 8557,
+    "wins": 4022,
+    "win_rate": 47.0
+  },
+  "ONE_TWO_PUNCH": {
+    "score": 72,
+    "elo": 1728.8,
+    "picks": 65913,
+    "wins": 27961,
+    "win_rate": 42.4
+  },
+  "PIERCING_WAIL": {
+    "score": 68,
+    "elo": 1692.8,
+    "picks": 272396,
+    "wins": 111661,
+    "win_rate": 41.0
+  },
+  "YOGA": {
+    "score": 66,
+    "elo": 1616.8,
+    "picks": 6204,
+    "wins": 2505,
+    "win_rate": 40.4
+  },
+  "COLOSSUS": {
+    "score": 68,
+    "elo": 1763.3,
+    "picks": 142722,
+    "wins": 58441,
+    "win_rate": 40.9
+  },
+  "MALAISE": {
+    "score": 100,
+    "elo": 1632.1,
+    "picks": 42865,
+    "wins": 23095,
+    "win_rate": 53.9
+  },
+  "PILLAGE": {
+    "score": 61,
+    "elo": 1530.0,
+    "picks": 66744,
+    "wins": 26066,
+    "win_rate": 39.1
+  },
+  "DYING_STAR": {
+    "score": 86,
+    "elo": 1760.5,
+    "picks": 58614,
+    "wins": 27178,
+    "win_rate": 46.4
+  },
+  "OFFERING": {
+    "score": 100,
+    "elo": 1879.9,
+    "picks": 99974,
+    "wins": 51791,
+    "win_rate": 51.8
+  },
+  "FOCUSED_STRIKE": {
+    "score": 26,
+    "elo": 1481.0,
+    "picks": 96884,
+    "wins": 27685,
+    "win_rate": 28.6
+  },
+  "POUNCE": {
+    "score": 40,
+    "elo": 1467.9,
+    "picks": 52683,
+    "wins": 17276,
+    "win_rate": 32.8
+  },
+  "DEFLECT": {
+    "score": 57,
+    "elo": 1572.2,
+    "picks": 176757,
+    "wins": 66521,
+    "win_rate": 37.6
+  },
+  "ASSASSINATE": {
+    "score": 92,
+    "elo": 1755.5,
+    "picks": 77670,
+    "wins": 37578,
+    "win_rate": 48.4
+  },
+  "HOLOGRAM": {
+    "score": 57,
+    "elo": 1656.9,
+    "picks": 205799,
+    "wins": 77804,
+    "win_rate": 37.8
+  },
+  "JUGGLING": {
+    "score": 61,
+    "elo": 1462.7,
+    "picks": 64716,
+    "wins": 25230,
+    "win_rate": 39.0
+  },
+  "VOID_FORM": {
+    "score": 89,
+    "elo": 1921.9,
+    "picks": 83715,
+    "wins": 39727,
+    "win_rate": 47.5
+  },
+  "WROUGHT_IN_WAR": {
+    "score": 31,
+    "elo": 1489.8,
+    "picks": 104990,
+    "wins": 31511,
+    "win_rate": 30.0
+  },
+  "ANGER": {
+    "score": 31,
+    "elo": 1523.6,
+    "picks": 147965,
+    "wins": 44562,
+    "win_rate": 30.1
+  },
+  "BULLET_TIME": {
+    "score": 79,
+    "elo": 1712.3,
+    "picks": 57605,
+    "wins": 25598,
+    "win_rate": 44.4
+  },
+  "BACKSTAB": {
+    "score": 51,
+    "elo": 1664.0,
+    "picks": 113689,
+    "wins": 40938,
+    "win_rate": 36.0
+  },
+  "SALVO": {
+    "score": 100,
+    "elo": 1126.3,
+    "picks": 13604,
+    "wins": 6898,
+    "win_rate": 50.7
+  },
+  "ORBIT": {
+    "score": 73,
+    "elo": 1706.0,
+    "picks": 133413,
+    "wins": 56888,
+    "win_rate": 42.6
+  },
+  "MAYHEM": {
+    "score": 100,
+    "elo": 1304.7,
+    "picks": 33685,
+    "wins": 18537,
+    "win_rate": 55.0
+  },
+  "INFERNO": {
+    "score": 47,
+    "elo": 1556.5,
+    "picks": 75701,
+    "wins": 26313,
+    "win_rate": 34.8
+  },
+  "ENFEEBLING_TOUCH": {
+    "score": 80,
+    "elo": 1791.0,
+    "picks": 129612,
+    "wins": 58034,
+    "win_rate": 44.8
+  },
+  "GLASSWORK": {
+    "score": 38,
+    "elo": 1614.9,
+    "picks": 68884,
+    "wins": 22138,
+    "win_rate": 32.1
+  },
+  "REFLECT": {
+    "score": 59,
+    "elo": 1767.5,
+    "picks": 124428,
+    "wins": 47690,
+    "win_rate": 38.3
+  },
+  "PARSE": {
+    "score": 85,
+    "elo": 1542.5,
+    "picks": 54117,
+    "wins": 25015,
+    "win_rate": 46.2
+  },
+  "BURNING_PACT": {
+    "score": 71,
+    "elo": 1652.4,
+    "picks": 111963,
+    "wins": 46894,
+    "win_rate": 41.9
+  },
+  "FAN_OF_KNIVES": {
+    "score": 91,
+    "elo": 1835.5,
+    "picks": 88213,
+    "wins": 42230,
+    "win_rate": 47.9
+  },
+  "BLOOD_WALL": {
+    "score": 44,
+    "elo": 1549.7,
+    "picks": 150339,
+    "wins": 51131,
+    "win_rate": 34.0
+  },
+  "DAGGER_THROW": {
+    "score": 43,
+    "elo": 1564.4,
+    "picks": 180326,
+    "wins": 60613,
+    "win_rate": 33.6
+  },
+  "DARKNESS": {
+    "score": 39,
+    "elo": 1605.8,
+    "picks": 63710,
+    "wins": 20538,
+    "win_rate": 32.2
+  },
+  "SPEEDSTER": {
+    "score": 62,
+    "elo": 1471.9,
+    "picks": 71066,
+    "wins": 27861,
+    "win_rate": 39.2
+  },
+  "NIGHTMARE": {
+    "score": 88,
+    "elo": 1635.5,
+    "picks": 43543,
+    "wins": 20528,
+    "win_rate": 47.1
+  },
+  "BOUNCING_FLASK": {
+    "score": 51,
+    "elo": 1590.0,
+    "picks": 78958,
+    "wins": 28328,
+    "win_rate": 35.9
+  },
+  "BURST": {
+    "score": 89,
+    "elo": 1773.0,
+    "picks": 72066,
+    "wins": 34157,
+    "win_rate": 47.4
+  },
+  "PILLAR_OF_CREATION": {
+    "score": 76,
+    "elo": 1537.4,
+    "picks": 68086,
+    "wins": 29691,
+    "win_rate": 43.6
+  },
+  "SUNDER": {
+    "score": 23,
+    "elo": 1448.2,
+    "picks": 42984,
+    "wins": 11846,
+    "win_rate": 27.6
+  },
+  "GLIMPSE_BEYOND": {
+    "score": 100,
+    "elo": 1814.6,
+    "picks": 32690,
+    "wins": 19968,
+    "win_rate": 61.1
+  },
+  "CHAOS": {
+    "score": 40,
+    "elo": 1554.0,
+    "picks": 54379,
+    "wins": 17735,
+    "win_rate": 32.6
+  },
+  "VITRIOL": {
+    "score": 67,
+    "elo": 1557.0,
+    "picks": 12861,
+    "wins": 5237,
+    "win_rate": 40.7
+  },
+  "SECOND_WIND": {
+    "score": 68,
+    "elo": 1551.4,
+    "picks": 76343,
+    "wins": 31327,
+    "win_rate": 41.0
+  },
+  "CONVERGENCE": {
+    "score": 67,
+    "elo": 1725.1,
+    "picks": 107837,
+    "wins": 44123,
+    "win_rate": 40.9
+  },
+  "SHATTER": {
+    "score": 54,
+    "elo": 1721.0,
+    "picks": 53168,
+    "wins": 19539,
+    "win_rate": 36.7
+  },
+  "INFLAME": {
+    "score": 46,
+    "elo": 1649.7,
+    "picks": 142959,
+    "wins": 49489,
+    "win_rate": 34.6
+  },
+  "ECHOING_SLASH": {
+    "score": 43,
+    "elo": 1587.2,
+    "picks": 54223,
+    "wins": 18128,
+    "win_rate": 33.4
+  },
+  "PRECISE_CUT": {
+    "score": 46,
+    "elo": 1435.0,
+    "picks": 45046,
+    "wins": 15493,
+    "win_rate": 34.4
+  },
+  "SUPERCRITICAL": {
+    "score": 84,
+    "elo": 1825.0,
+    "picks": 68448,
+    "wins": 31431,
+    "win_rate": 45.9
+  },
+  "SUMMON_FORTH": {
+    "score": 61,
+    "elo": 1687.3,
+    "picks": 91002,
+    "wins": 35423,
+    "win_rate": 38.9
+  },
+  "SOUL_STORM": {
+    "score": 70,
+    "elo": 1629.8,
+    "picks": 38996,
+    "wins": 16210,
+    "win_rate": 41.6
+  },
+  "PACTS_END": {
+    "score": 77,
+    "elo": 1661.0,
+    "picks": 43569,
+    "wins": 19038,
+    "win_rate": 43.7
+  },
+  "VEILPIERCER": {
+    "score": 58,
+    "elo": 1527.0,
+    "picks": 37609,
+    "wins": 14311,
+    "win_rate": 38.1
+  },
+  "STRANGLE": {
+    "score": 57,
+    "elo": 1557.2,
+    "picks": 77461,
+    "wins": 29315,
+    "win_rate": 37.8
+  },
+  "DIRGE": {
+    "score": 72,
+    "elo": 1696.9,
+    "picks": 98636,
+    "wins": 41765,
+    "win_rate": 42.3
+  },
+  "POISONED_STAB": {
+    "score": 31,
+    "elo": 1499.9,
+    "picks": 126840,
+    "wins": 37843,
+    "win_rate": 29.8
+  },
+  "GATHER_LIGHT": {
+    "score": 47,
+    "elo": 1708.2,
+    "picks": 246451,
+    "wins": 85950,
+    "win_rate": 34.9
+  },
+  "RIGHT_HAND_HAND": {
+    "score": 56,
+    "elo": 1571.1,
+    "picks": 63717,
+    "wins": 23856,
+    "win_rate": 37.4
+  },
+  "SERPENT_FORM": {
+    "score": 95,
+    "elo": 1765.8,
+    "picks": 69113,
+    "wins": 33918,
+    "win_rate": 49.1
+  },
+  "BOMBARDMENT": {
+    "score": 85,
+    "elo": 1724.1,
+    "picks": 50860,
+    "wins": 23446,
+    "win_rate": 46.1
+  },
+  "PAGESTORM": {
+    "score": 85,
+    "elo": 1466.5,
+    "picks": 51870,
+    "wins": 23987,
+    "win_rate": 46.2
+  },
+  "MIDNIGHT": {
+    "score": 100,
+    "elo": 1837.8,
+    "picks": 11480,
+    "wins": 7538,
+    "win_rate": 65.7
+  },
+  "BEAT_INTO_SHAPE": {
+    "score": 67,
+    "elo": 1664.8,
+    "picks": 42638,
+    "wins": 17347,
+    "win_rate": 40.7
+  },
+  "SPUR": {
+    "score": 52,
+    "elo": 1657.3,
+    "picks": 86798,
+    "wins": 31537,
+    "win_rate": 36.3
+  },
+  "WAH_CHO_KI": {
+    "score": 99,
+    "elo": 1976.6,
+    "picks": 19505,
+    "wins": 9843,
+    "win_rate": 50.5
+  },
+  "DELAY": {
+    "score": 64,
+    "elo": 1671.7,
+    "picks": 90470,
+    "wins": 35969,
+    "win_rate": 39.8
+  },
+  "CASCADE": {
+    "score": 93,
+    "elo": 1693.4,
+    "picks": 55964,
+    "wins": 27219,
+    "win_rate": 48.6
+  },
+  "SETUP_STRIKE": {
+    "score": 32,
+    "elo": 1525.0,
+    "picks": 145297,
+    "wins": 44060,
+    "win_rate": 30.3
+  },
+  "TEMPEST": {
+    "score": 49,
+    "elo": 1607.5,
+    "picks": 68927,
+    "wins": 24281,
+    "win_rate": 35.2
+  },
+  "EXPECT_A_FIGHT": {
+    "score": 58,
+    "elo": 1578.5,
+    "picks": 84316,
+    "wins": 31980,
+    "win_rate": 37.9
+  },
+  "QUICK_SHOT": {
+    "score": 27,
+    "elo": 1383.4,
+    "picks": 14999,
+    "wins": 4333,
+    "win_rate": 28.9
+  },
+  "CACOPHONY": {
+    "score": 100,
+    "elo": 1824.5,
+    "picks": 8549,
+    "wins": 5216,
+    "win_rate": 61.0
+  },
+  "SNEAKY": {
+    "score": 100,
+    "elo": 1799.4,
+    "picks": 36923,
+    "wins": 22474,
+    "win_rate": 60.9
+  },
+  "VICIOUS": {
+    "score": 73,
+    "elo": 1563.6,
+    "picks": 106477,
+    "wins": 45197,
+    "win_rate": 42.4
+  },
+  "ALIGNMENT": {
+    "score": 67,
+    "elo": 1656.3,
+    "picks": 87980,
+    "wins": 35937,
+    "win_rate": 40.8
+  },
+  "DECISIONS_DECISIONS": {
+    "score": 99,
+    "elo": 1784.7,
+    "picks": 62517,
+    "wins": 31413,
+    "win_rate": 50.2
+  },
+  "HEIRLOOM_HAMMER": {
+    "score": 74,
+    "elo": 1553.4,
+    "picks": 27540,
+    "wins": 11780,
+    "win_rate": 42.8
+  },
+  "AFTERLIFE": {
+    "score": 46,
+    "elo": 1532.4,
+    "picks": 104836,
+    "wins": 36122,
+    "win_rate": 34.5
+  },
+  "SWORD_SAGE": {
+    "score": 86,
+    "elo": 1779.2,
+    "picks": 52383,
+    "wins": 24381,
+    "win_rate": 46.5
+  },
+  "WHIRLWIND": {
+    "score": 44,
+    "elo": 1577.7,
+    "picks": 85715,
+    "wins": 29150,
+    "win_rate": 34.0
+  },
+  "RUPTURE": {
+    "score": 56,
+    "elo": 1590.2,
+    "picks": 113333,
+    "wins": 42481,
+    "win_rate": 37.5
+  },
+  "ROCKET_PUNCH": {
+    "score": 69,
+    "elo": 1532.1,
+    "picks": 57066,
+    "wins": 23543,
+    "win_rate": 41.3
+  },
+  "FUSION": {
+    "score": 43,
+    "elo": 1585.2,
+    "picks": 61529,
+    "wins": 20615,
+    "win_rate": 33.5
+  },
+  "FINISHER": {
+    "score": 67,
+    "elo": 1573.6,
+    "picks": 82954,
+    "wins": 33768,
+    "win_rate": 40.7
+  },
+  "DRUM_OF_BATTLE": {
+    "score": 72,
+    "elo": 1494.1,
+    "picks": 50408,
+    "wins": 21361,
+    "win_rate": 42.4
+  },
+  "DEVASTATE": {
+    "score": 42,
+    "elo": 1495.6,
+    "picks": 49877,
+    "wins": 16553,
+    "win_rate": 33.2
+  },
+  "CRESCENT_SPEAR": {
+    "score": 36,
+    "elo": 1493.0,
+    "picks": 96575,
+    "wins": 30380,
+    "win_rate": 31.5
+  },
+  "SKEWER": {
+    "score": 46,
+    "elo": 1317.0,
+    "picks": 27103,
+    "wins": 9324,
+    "win_rate": 34.4
+  },
+  "THUNDER": {
+    "score": 47,
+    "elo": 1694.1,
+    "picks": 116473,
+    "wins": 40373,
+    "win_rate": 34.7
+  },
+  "BOUNCE": {
+    "score": 71,
+    "elo": 1704.2,
+    "picks": 10289,
+    "wins": 4323,
+    "win_rate": 42.0
+  },
+  "BUBBLE_BUBBLE": {
+    "score": 60,
+    "elo": 1623.1,
+    "picks": 83899,
+    "wins": 32507,
+    "win_rate": 38.7
+  },
+  "GRAND_FINALE": {
+    "score": 60,
+    "elo": 1406.9,
+    "picks": 20338,
+    "wins": 7894,
+    "win_rate": 38.8
+  },
+  "NEUTRON_AEGIS": {
+    "score": 80,
+    "elo": 1649.0,
+    "picks": 35973,
+    "wins": 16123,
+    "win_rate": 44.8
+  },
+  "RICOCHET": {
+    "score": 43,
+    "elo": 1509.2,
+    "picks": 142634,
+    "wins": 47936,
+    "win_rate": 33.6
+  },
+  "BULLY": {
+    "score": 65,
+    "elo": 1648.7,
+    "picks": 102144,
+    "wins": 40989,
+    "win_rate": 40.1
+  },
+  "HIGH_FIVE": {
+    "score": 52,
+    "elo": 1614.0,
+    "picks": 79833,
+    "wins": 29007,
+    "win_rate": 36.3
+  },
+  "UNTOUCHABLE": {
+    "score": 55,
+    "elo": 1544.3,
+    "picks": 162376,
+    "wins": 60152,
+    "win_rate": 37.0
+  },
+  "CHILD_OF_THE_STARS": {
+    "score": 67,
+    "elo": 1688.4,
+    "picks": 131789,
+    "wins": 53861,
+    "win_rate": 40.9
+  },
+  "DEFRAGMENT": {
+    "score": 83,
+    "elo": 1907.8,
+    "picks": 77551,
+    "wins": 35427,
+    "win_rate": 45.7
+  },
+  "SEVEN_STARS": {
+    "score": 70,
+    "elo": 1680.3,
+    "picks": 45276,
+    "wins": 18921,
+    "win_rate": 41.8
+  },
+  "SACRIFICE": {
+    "score": 69,
+    "elo": 1526.7,
+    "picks": 20417,
+    "wins": 8467,
+    "win_rate": 41.5
+  },
+  "FETCH": {
+    "score": 62,
+    "elo": 1657.1,
+    "picks": 90070,
+    "wins": 35392,
+    "win_rate": 39.3
+  },
+  "EIDOLON": {
+    "score": 76,
+    "elo": 1382.8,
+    "picks": 13126,
+    "wins": 5696,
+    "win_rate": 43.4
+  },
+  "CONSUMING_SHADOW": {
+    "score": 53,
+    "elo": 1601.0,
+    "picks": 29479,
+    "wins": 10781,
+    "win_rate": 36.6
+  },
+  "EPIC_RETRIEVAL": {
+    "score": 34,
+    "elo": 1522.6,
+    "picks": 10818,
+    "wins": 3345,
+    "win_rate": 30.9
+  },
+  "HAND_TRICK": {
+    "score": 56,
+    "elo": 1565.3,
+    "picks": 60711,
+    "wins": 22755,
+    "win_rate": 37.5
+  },
+  "KI_HOP": {
+    "score": 45,
+    "elo": 1497.3,
+    "picks": 24889,
+    "wins": 8483,
+    "win_rate": 34.1
+  },
+  "BARRAGE": {
+    "score": 34,
+    "elo": 1451.5,
+    "picks": 72324,
+    "wins": 22266,
+    "win_rate": 30.8
+  },
+  "HEMOKINESIS": {
+    "score": 35,
+    "elo": 1460.3,
+    "picks": 49738,
+    "wins": 15521,
+    "win_rate": 31.2
+  },
+  "RUMMAGE": {
+    "score": 66,
+    "elo": 1466.3,
+    "picks": 8488,
+    "wins": 3434,
+    "win_rate": 40.5
+  },
+  "CALCIFY": {
+    "score": 51,
+    "elo": 1557.4,
+    "picks": 59145,
+    "wins": 21262,
+    "win_rate": 35.9
+  },
+  "WAH_CHO": {
+    "score": 62,
+    "elo": 1764.6,
+    "picks": 24340,
+    "wins": 9544,
+    "win_rate": 39.2
+  },
+  "BLOT_OUT_THE_SKY": {
+    "score": 41,
+    "elo": 1538.5,
+    "picks": 11446,
+    "wins": 3774,
+    "win_rate": 33.0
+  },
+  "ROYAL_GAMBLE": {
+    "score": 69,
+    "elo": 1697.5,
+    "picks": 96474,
+    "wins": 39829,
+    "win_rate": 41.3
+  },
+  "SELF_DEPRECATE": {
+    "score": 100,
+    "elo": 1732.6,
+    "picks": 4168,
+    "wins": 2240,
+    "win_rate": 53.7
+  },
+  "SERRATED_ARROWS": {
+    "score": 40,
+    "elo": 1604.7,
+    "picks": 19389,
+    "wins": 6344,
+    "win_rate": 32.7
+  },
+  "COVERING_FIRE": {
+    "score": 81,
+    "elo": 1697.9,
+    "picks": 3764,
+    "wins": 1695,
+    "win_rate": 45.0
+  },
+  "HARMONIC_SHIELD": {
+    "score": 47,
+    "elo": 1439.0,
+    "picks": 7482,
+    "wins": 2598,
+    "win_rate": 34.7
+  },
+  "HEAVY_SHOT": {
+    "score": 23,
+    "elo": 1487.4,
+    "picks": 20840,
+    "wins": 5768,
+    "win_rate": 27.7
+  },
+  "PUNCH_OF_JOY": {
+    "score": 52,
+    "elo": 1514.6,
+    "picks": 9921,
+    "wins": 3587,
+    "win_rate": 36.2
+  },
+  "UPROOT": {
+    "score": 34,
+    "elo": 1602.7,
+    "picks": 15645,
+    "wins": 4821,
+    "win_rate": 30.8
+  },
+  "EXPLOSIVE_ARROWS": {
+    "score": 25,
+    "elo": 1633.7,
+    "picks": 10882,
+    "wins": 3056,
+    "win_rate": 28.1
+  },
+  "SHOW_OFF": {
+    "score": 25,
+    "elo": 1582.6,
+    "picks": 6905,
+    "wins": 1946,
+    "win_rate": 28.2
+  },
+  "SKY_SHOT": {
+    "score": 59,
+    "elo": 1747.8,
+    "picks": 12199,
+    "wins": 4686,
+    "win_rate": 38.4
+  },
+  "LOCKED_IN": {
+    "score": 47,
+    "elo": 1418.7,
+    "picks": 6918,
+    "wins": 2410,
+    "win_rate": 34.8
+  },
+  "RHYTHM_STRIKE": {
+    "score": 53,
+    "elo": 1511.9,
+    "picks": 10222,
+    "wins": 3743,
+    "win_rate": 36.6
+  },
+  "HOBBLING_SHOT": {
+    "score": 59,
+    "elo": 1630.9,
+    "picks": 17098,
+    "wins": 6564,
+    "win_rate": 38.4
+  },
+  "ECSTASY": {
+    "score": 76,
+    "elo": 1700.4,
+    "picks": 9116,
+    "wins": 3969,
+    "win_rate": 43.5
+  },
+  "MOTIF": {
+    "score": 83,
+    "elo": 1598.4,
+    "picks": 16368,
+    "wins": 7476,
+    "win_rate": 45.7
+  },
+  "BRACE": {
+    "score": 45,
+    "elo": 1590.7,
+    "picks": 14997,
+    "wins": 5114,
+    "win_rate": 34.1
+  },
+  "CHO_KI": {
+    "score": 57,
+    "elo": 1700.8,
+    "picks": 21016,
+    "wins": 7963,
+    "win_rate": 37.9
+  },
+  "YAH": {
+    "score": 59,
+    "elo": 1767.1,
+    "picks": 11591,
+    "wins": 4445,
+    "win_rate": 38.3
+  },
+  "OPTIMISM": {
+    "score": 42,
+    "elo": 1562.1,
+    "picks": 1328,
+    "wins": 442,
+    "win_rate": 33.3
+  },
+  "HONING": {
+    "score": 60,
+    "elo": 1758.5,
+    "picks": 10888,
+    "wins": 4205,
+    "win_rate": 38.6
+  },
+  "CHO_CHORUS": {
+    "score": 62,
+    "elo": 1605.6,
+    "picks": 7089,
+    "wins": 2777,
+    "win_rate": 39.2
+  },
+  "RECALL": {
+    "score": 29,
+    "elo": 1470.1,
+    "picks": 23616,
+    "wins": 6948,
+    "win_rate": 29.4
+  },
+  "FIGHT_ME": {
+    "score": 39,
+    "elo": 1540.7,
+    "picks": 69344,
+    "wins": 22449,
+    "win_rate": 32.4
+  },
+  "MASTER_OF_STRATEGY": {
+    "score": 100,
+    "elo": 1329.4,
+    "picks": 42305,
+    "wins": 26527,
+    "win_rate": 62.7
+  },
+  "POMMEL_STRIKE": {
+    "score": 50,
+    "elo": 1699.4,
+    "picks": 273360,
+    "wins": 97104,
+    "win_rate": 35.5
+  },
+  "BATTLE_TRANCE": {
+    "score": 74,
+    "elo": 1746.3,
+    "picks": 163022,
+    "wins": 69766,
+    "win_rate": 42.8
+  },
+  "COOLHEADED": {
+    "score": 51,
+    "elo": 1628.0,
+    "picks": 192510,
+    "wins": 69205,
+    "win_rate": 35.9
+  },
+  "PERFECTED_STRIKE": {
+    "score": 28,
+    "elo": 1582.0,
+    "picks": 153843,
+    "wins": 44710,
+    "win_rate": 29.1
+  },
+  "NEGATIVE_PULSE": {
+    "score": 35,
+    "elo": 1661.0,
+    "picks": 199047,
+    "wins": 62078,
+    "win_rate": 31.2
+  },
+  "UPPERCUT": {
+    "score": 58,
+    "elo": 1634.1,
+    "picks": 107361,
+    "wins": 40749,
+    "win_rate": 38.0
+  },
+  "FOOTWORK": {
+    "score": 72,
+    "elo": 1752.6,
+    "picks": 198660,
+    "wins": 84036,
+    "win_rate": 42.3
+  },
+  "STARDUST": {
+    "score": 66,
+    "elo": 1598.9,
+    "picks": 79783,
+    "wins": 32378,
+    "win_rate": 40.6
+  },
+  "MISERY": {
+    "score": 86,
+    "elo": 1752.5,
+    "picks": 58165,
+    "wins": 27099,
+    "win_rate": 46.6
+  },
+  "ULTIMATE_DEFEND": {
+    "score": 74,
+    "elo": 1349.1,
+    "picks": 97574,
+    "wins": 41881,
+    "win_rate": 42.9
+  },
+  "DEATHS_DOOR": {
+    "score": 61,
+    "elo": 1626.8,
+    "picks": 74327,
+    "wins": 28997,
+    "win_rate": 39.0
+  },
+  "PULL_FROM_BELOW": {
+    "score": 70,
+    "elo": 1475.7,
+    "picks": 41565,
+    "wins": 17343,
+    "win_rate": 41.7
+  },
+  "TRACKING": {
+    "score": 100,
+    "elo": 1750.6,
+    "picks": 64039,
+    "wins": 33200,
+    "win_rate": 51.8
+  },
+  "BALL_LIGHTNING": {
+    "score": 22,
+    "elo": 1576.1,
+    "picks": 146891,
+    "wins": 40259,
+    "win_rate": 27.4
+  },
+  "LEADING_STRIKE": {
+    "score": 53,
+    "elo": 1638.7,
+    "picks": 224168,
+    "wins": 81687,
+    "win_rate": 36.4
+  },
+  "ICE_LANCE": {
+    "score": 76,
+    "elo": 1667.0,
+    "picks": 43707,
+    "wins": 18961,
+    "win_rate": 43.4
+  },
+  "SKIM": {
+    "score": 80,
+    "elo": 1631.8,
+    "picks": 73910,
+    "wins": 33063,
+    "win_rate": 44.7
+  },
+  "UPROAR": {
+    "score": 34,
+    "elo": 1422.5,
+    "picks": 63307,
+    "wins": 19558,
+    "win_rate": 30.9
+  },
+  "CHILL": {
+    "score": 59,
+    "elo": 1688.8,
+    "picks": 93780,
+    "wins": 35947,
+    "win_rate": 38.3
+  },
+  "COMET": {
+    "score": 89,
+    "elo": 1729.6,
+    "picks": 53561,
+    "wins": 25394,
+    "win_rate": 47.4
+  },
+  "CAPTURE_SPIRIT": {
+    "score": 65,
+    "elo": 1689.5,
+    "picks": 95563,
+    "wins": 38247,
+    "win_rate": 40.0
+  },
+  "FERAL": {
+    "score": 58,
+    "elo": 1622.7,
+    "picks": 88729,
+    "wins": 33842,
+    "win_rate": 38.1
+  },
+  "PHANTOM_BLADES": {
+    "score": 74,
+    "elo": 1640.8,
+    "picks": 105256,
+    "wins": 45026,
+    "win_rate": 42.8
+  },
+  "DEMESNE": {
+    "score": 100,
+    "elo": 1922.8,
+    "picks": 84423,
+    "wins": 43931,
+    "win_rate": 52.0
+  },
+  "THINKING_AHEAD": {
+    "score": 96,
+    "elo": 1306.6,
+    "picks": 26695,
+    "wins": 13224,
+    "win_rate": 49.5
+  },
+  "LUNAR_BLAST": {
+    "score": 67,
+    "elo": 1433.9,
+    "picks": 25406,
+    "wins": 10330,
+    "win_rate": 40.7
+  },
+  "WHITE_NOISE": {
+    "score": 54,
+    "elo": 1803.1,
+    "picks": 122841,
+    "wins": 45172,
+    "win_rate": 36.8
+  },
+  "TOOLS_OF_THE_TRADE": {
+    "score": 100,
+    "elo": 1817.7,
+    "picks": 80058,
+    "wins": 41433,
+    "win_rate": 51.8
+  },
+  "DODGE_AND_ROLL": {
+    "score": 56,
+    "elo": 1483.9,
+    "picks": 122047,
+    "wins": 45725,
+    "win_rate": 37.5
+  },
+  "SECRET_WEAPON": {
+    "score": 100,
+    "elo": 1170.6,
+    "picks": 16860,
+    "wins": 9775,
+    "win_rate": 58.0
+  },
+  "CRUELTY": {
+    "score": 75,
+    "elo": 1793.0,
+    "picks": 107404,
+    "wins": 46246,
+    "win_rate": 43.1
+  },
+  "SOW": {
+    "score": 16,
+    "elo": 1435.2,
+    "picks": 85770,
+    "wins": 21947,
+    "win_rate": 25.6
+  },
+  "BULK_UP": {
+    "score": 61,
+    "elo": 1584.1,
+    "picks": 75526,
+    "wins": 29434,
+    "win_rate": 39.0
+  },
+  "TREMBLE": {
+    "score": 48,
+    "elo": 1606.2,
+    "picks": 247592,
+    "wins": 87025,
+    "win_rate": 35.1
+  },
+  "BARRICADE": {
+    "score": 90,
+    "elo": 1768.4,
+    "picks": 69297,
+    "wins": 33081,
+    "win_rate": 47.7
+  },
+  "HOTFIX": {
+    "score": 40,
+    "elo": 1582.3,
+    "picks": 157467,
+    "wins": 51466,
+    "win_rate": 32.7
+  },
+  "BONE_SHARDS": {
+    "score": 42,
+    "elo": 1532.4,
+    "picks": 56198,
+    "wins": 18631,
+    "win_rate": 33.2
+  },
+  "TESLA_COIL": {
+    "score": 35,
+    "elo": 1609.2,
+    "picks": 82212,
+    "wins": 25576,
+    "win_rate": 31.1
+  },
+  "GENESIS": {
+    "score": 82,
+    "elo": 1831.4,
+    "picks": 67437,
+    "wins": 30542,
+    "win_rate": 45.3
+  },
+  "KINGLY_PUNCH": {
+    "score": 31,
+    "elo": 1479.3,
+    "picks": 45145,
+    "wins": 13579,
+    "win_rate": 30.1
+  },
+  "BLACK_HOLE": {
+    "score": 56,
+    "elo": 1652.2,
+    "picks": 114255,
+    "wins": 42663,
+    "win_rate": 37.3
+  },
+  "HOWL_FROM_BEYOND": {
+    "score": 45,
+    "elo": 1521.4,
+    "picks": 61762,
+    "wins": 21023,
+    "win_rate": 34.0
+  },
+  "ENVENOM": {
+    "score": 82,
+    "elo": 1783.5,
+    "picks": 72763,
+    "wins": 32841,
+    "win_rate": 45.1
+  },
+  "KNIFE_TRAP": {
+    "score": 100,
+    "elo": 1816.8,
+    "picks": 82731,
+    "wins": 44493,
+    "win_rate": 53.8
+  },
+  "FOREGONE_CONCLUSION": {
+    "score": 87,
+    "elo": 1608.6,
+    "picks": 34353,
+    "wins": 16112,
+    "win_rate": 46.9
+  },
+  "DARK_EMBRACE": {
+    "score": 99,
+    "elo": 1643.3,
+    "picks": 42779,
+    "wins": 21565,
+    "win_rate": 50.4
+  },
+  "ROLLING_BOULDER": {
+    "score": 84,
+    "elo": 1244.9,
+    "picks": 25394,
+    "wins": 11647,
+    "win_rate": 45.9
+  },
+  "SHROUD": {
+    "score": 65,
+    "elo": 1592.7,
+    "picks": 83172,
+    "wins": 33523,
+    "win_rate": 40.3
+  },
+  "THE_GAMBIT": {
+    "score": 100,
+    "elo": 1053.6,
+    "picks": 8284,
+    "wins": 4226,
+    "win_rate": 51.0
+  },
+  "ADRENALINE": {
+    "score": 100,
+    "elo": 1999.9,
+    "picks": 119061,
+    "wins": 63660,
+    "win_rate": 53.5
+  },
+  "REBOOT": {
+    "score": 92,
+    "elo": 1737.2,
+    "picks": 50866,
+    "wins": 24632,
+    "win_rate": 48.4
+  },
+  "CALL_OF_THE_VOID": {
+    "score": 92,
+    "elo": 1770.5,
+    "picks": 56864,
+    "wins": 27382,
+    "win_rate": 48.2
+  },
+  "PROWESS": {
+    "score": 71,
+    "elo": 1451.5,
+    "picks": 55001,
+    "wins": 23154,
+    "win_rate": 42.1
+  },
+  "FTL": {
+    "score": 55,
+    "elo": 1632.1,
+    "picks": 89461,
+    "wins": 33136,
+    "win_rate": 37.0
+  },
+  "GAMMA_BLAST": {
+    "score": 67,
+    "elo": 1617.5,
+    "picks": 85902,
+    "wins": 34987,
+    "win_rate": 40.7
+  },
+  "DARK_SHACKLES": {
+    "score": 98,
+    "elo": 1452.0,
+    "picks": 50542,
+    "wins": 25273,
+    "win_rate": 50.0
+  },
+  "HEGEMONY": {
+    "score": 51,
+    "elo": 1516.9,
+    "picks": 53072,
+    "wins": 19051,
+    "win_rate": 35.9
+  },
+  "ARSENAL": {
+    "score": 92,
+    "elo": 1740.3,
+    "picks": 38960,
+    "wins": 18869,
+    "win_rate": 48.4
+  },
+  "FLANKING": {
+    "score": 100,
+    "elo": 1707.7,
+    "picks": 48397,
+    "wins": 27933,
+    "win_rate": 57.7
+  },
+  "PREP_TIME": {
+    "score": 60,
+    "elo": 1290.7,
+    "picks": 25894,
+    "wins": 10009,
+    "win_rate": 38.7
+  },
+  "DEFY": {
+    "score": 58,
+    "elo": 1680.4,
+    "picks": 230621,
+    "wins": 87667,
+    "win_rate": 38.0
+  },
+  "DISMANTLE": {
+    "score": 47,
+    "elo": 1606.9,
+    "picks": 96536,
+    "wins": 33607,
+    "win_rate": 34.8
+  },
+  "OBLIVION": {
+    "score": 82,
+    "elo": 1763.8,
+    "picks": 55322,
+    "wins": 25075,
+    "win_rate": 45.3
+  },
+  "TRASH_TO_TREASURE": {
+    "score": 79,
+    "elo": 1723.8,
+    "picks": 45454,
+    "wins": 20196,
+    "win_rate": 44.4
+  },
+  "LEAP": {
+    "score": 34,
+    "elo": 1538.7,
+    "picks": 135217,
+    "wins": 41641,
+    "win_rate": 30.8
+  },
+  "ENTROPY": {
+    "score": 100,
+    "elo": 1195.9,
+    "picks": 17624,
+    "wins": 9157,
+    "win_rate": 52.0
+  },
+  "HIDDEN_GEM": {
+    "score": 100,
+    "elo": 1444.8,
+    "picks": 71218,
+    "wins": 37143,
+    "win_rate": 52.2
+  },
+  "SUCKER_PUNCH": {
+    "score": 43,
+    "elo": 1414.6,
+    "picks": 93083,
+    "wins": 31302,
+    "win_rate": 33.6
+  },
+  "EQUILIBRIUM": {
+    "score": 83,
+    "elo": 1302.2,
+    "picks": 30291,
+    "wins": 13818,
+    "win_rate": 45.6
+  },
+  "FISTICUFFS": {
+    "score": 70,
+    "elo": 1339.6,
+    "picks": 36062,
+    "wins": 15037,
+    "win_rate": 41.7
+  },
+  "ROYALTIES": {
+    "score": 60,
+    "elo": 1629.9,
+    "picks": 33763,
+    "wins": 13010,
+    "win_rate": 38.5
+  },
+  "MONARCHS_GAZE": {
+    "score": 90,
+    "elo": 1636.7,
+    "picks": 33782,
+    "wins": 16100,
+    "win_rate": 47.7
+  },
+  "KNOW_THY_PLACE": {
+    "score": 56,
+    "elo": 1606.4,
+    "picks": 179877,
+    "wins": 67154,
+    "win_rate": 37.3
+  },
+  "ERADICATE": {
+    "score": 94,
+    "elo": 1647.8,
+    "picks": 41110,
+    "wins": 20069,
+    "win_rate": 48.8
+  },
+  "BOLAS": {
+    "score": 100,
+    "elo": 1156.0,
+    "picks": 16691,
+    "wins": 8831,
+    "win_rate": 52.9
+  },
+  "REND": {
+    "score": 100,
+    "elo": 1020.5,
+    "picks": 5889,
+    "wins": 3363,
+    "win_rate": 57.1
+  },
+  "FASTEN": {
+    "score": 61,
+    "elo": 1478.8,
+    "picks": 66362,
+    "wins": 25796,
+    "win_rate": 38.9
+  },
+  "ALCHEMIZE": {
+    "score": 100,
+    "elo": 1234.5,
+    "picks": 21722,
+    "wins": 11760,
+    "win_rate": 54.1
+  },
+  "JACKPOT": {
+    "score": 100,
+    "elo": 1280.7,
+    "picks": 30277,
+    "wins": 15818,
+    "win_rate": 52.2
+  },
+  "DRAMATIC_ENTRANCE": {
+    "score": 53,
+    "elo": 1384.3,
+    "picks": 47690,
+    "wins": 17440,
+    "win_rate": 36.6
+  },
+  "REAVE": {
+    "score": 32,
+    "elo": 1483.3,
+    "picks": 97012,
+    "wins": 29483,
+    "win_rate": 30.4
+  },
+  "CREATIVE_AI": {
+    "score": 77,
+    "elo": 1839.3,
+    "picks": 66123,
+    "wins": 28915,
+    "win_rate": 43.7
+  },
+  "MIMIC": {
+    "score": 100,
+    "elo": 1354.3,
+    "picks": 12518,
+    "wins": 7998,
+    "win_rate": 63.9
+  },
+  "SLEIGHT_OF_FLESH": {
+    "score": 68,
+    "elo": 1612.1,
+    "picks": 91870,
+    "wins": 37632,
+    "win_rate": 41.0
+  },
+  "FADE": {
+    "score": 98,
+    "elo": 1566.4,
+    "picks": 8865,
+    "wins": 4458,
+    "win_rate": 50.3
+  },
+  "FRIENDSHIP": {
+    "score": 78,
+    "elo": 1721.6,
+    "picks": 136055,
+    "wins": 59856,
+    "win_rate": 44.0
+  },
+  "CRUSH_UNDER": {
+    "score": 33,
+    "elo": 1504.2,
+    "picks": 120450,
+    "wins": 36718,
+    "win_rate": 30.5
+  },
+  "BODY_SLAM": {
+    "score": 63,
+    "elo": 1490.1,
+    "picks": 117999,
+    "wins": 46865,
+    "win_rate": 39.7
+  },
+  "PALE_BLUE_DOT": {
+    "score": 98,
+    "elo": 1417.7,
+    "picks": 43900,
+    "wins": 21944,
+    "win_rate": 50.0
+  },
+  "REANIMATE": {
+    "score": 88,
+    "elo": 1746.2,
+    "picks": 55209,
+    "wins": 25972,
+    "win_rate": 47.0
+  },
+  "FLASH_OF_STEEL": {
+    "score": 84,
+    "elo": 1440.7,
+    "picks": 57373,
+    "wins": 26251,
+    "win_rate": 45.8
+  },
+  "MOMENTUM_STRIKE": {
+    "score": 27,
+    "elo": 1490.9,
+    "picks": 97607,
+    "wins": 28037,
+    "win_rate": 28.7
+  },
+  "NOSTALGIA": {
+    "score": 100,
+    "elo": 1235.8,
+    "picks": 18117,
+    "wins": 9820,
+    "win_rate": 54.2
+  },
+  "GRAVEBLAST": {
+    "score": 69,
+    "elo": 1513.7,
+    "picks": 112594,
+    "wins": 46579,
+    "win_rate": 41.4
+  },
+  "NOT_YET": {
+    "score": 76,
+    "elo": 1737.5,
+    "picks": 54302,
+    "wins": 23638,
+    "win_rate": 43.5
+  },
+  "THE_BOMB": {
+    "score": 38,
+    "elo": 1253.8,
+    "picks": 22070,
+    "wins": 7092,
+    "win_rate": 32.1
+  },
+  "BURY": {
+    "score": 60,
+    "elo": 1421.2,
+    "picks": 32979,
+    "wins": 12746,
+    "win_rate": 38.6
+  },
+  "WAH_KI": {
+    "score": 66,
+    "elo": 1718.8,
+    "picks": 21554,
+    "wins": 8746,
+    "win_rate": 40.6
+  },
+  "NOCK": {
+    "score": 23,
+    "elo": 1542.9,
+    "picks": 29249,
+    "wins": 8033,
+    "win_rate": 27.5
+  },
+  "ANGUISH": {
+    "score": 53,
+    "elo": 1458.7,
+    "picks": 7538,
+    "wins": 2748,
+    "win_rate": 36.5
+  },
+  "ENCORE": {
+    "score": 79,
+    "elo": 1719.6,
+    "picks": 10579,
+    "wins": 4700,
+    "win_rate": 44.4
+  },
+  "SIMPLETON": {
+    "score": 47,
+    "elo": 1712.7,
+    "picks": 9358,
+    "wins": 3241,
+    "win_rate": 34.6
+  },
+  "GO_FOR_THE_EYES": {
+    "score": 48,
+    "elo": 1602.7,
+    "picks": 168794,
+    "wins": 59114,
+    "win_rate": 35.0
+  },
+  "SORROWFUL_STRIKE": {
+    "score": 34,
+    "elo": 1376.9,
+    "picks": 6959,
+    "wins": 2153,
+    "win_rate": 30.9
+  },
+  "SPECTRUM_SHIFT": {
+    "score": 73,
+    "elo": 1590.7,
+    "picks": 88427,
+    "wins": 37588,
+    "win_rate": 42.5
+  },
+  "FLORESCENCE": {
+    "score": 41,
+    "elo": 1586.6,
+    "picks": 6739,
+    "wins": 2219,
+    "win_rate": 32.9
+  },
+  "QUIETUS": {
+    "score": 52,
+    "elo": 1555.1,
+    "picks": 5903,
+    "wins": 2140,
+    "win_rate": 36.3
+  },
+  "CODA": {
+    "score": 78,
+    "elo": 1611.7,
+    "picks": 7174,
+    "wins": 3155,
+    "win_rate": 44.0
+  },
+  "NAIL": {
+    "score": 67,
+    "elo": 1689.9,
+    "picks": 10241,
+    "wins": 4175,
+    "win_rate": 40.8
+  },
+  "TIMBER": {
+    "score": 14,
+    "elo": 1405.8,
+    "picks": 6575,
+    "wins": 1628,
+    "win_rate": 24.8
+  },
+  "BLOSSOM_SHOT": {
+    "score": 34,
+    "elo": 1496.3,
+    "picks": 8286,
+    "wins": 2554,
+    "win_rate": 30.8
+  },
+  "UNDEATH": {
+    "score": 77,
+    "elo": 1744.4,
+    "picks": 55626,
+    "wins": 24295,
+    "win_rate": 43.7
+  },
+  "LULLABY": {
+    "score": 79,
+    "elo": 1700.7,
+    "picks": 9225,
+    "wins": 4107,
+    "win_rate": 44.5
+  },
+  "UNRELENTING": {
+    "score": 40,
+    "elo": 1570.9,
+    "picks": 76316,
+    "wins": 25037,
+    "win_rate": 32.8
+  },
+  "SEEKING_EDGE": {
+    "score": 69,
+    "elo": 1766.7,
+    "picks": 58947,
+    "wins": 24301,
+    "win_rate": 41.2
+  },
+  "REFLEX": {
+    "score": 79,
+    "elo": 1623.4,
+    "picks": 76650,
+    "wins": 33934,
+    "win_rate": 44.3
+  },
+  "BEAM_CELL": {
+    "score": 45,
+    "elo": 1581.5,
+    "picks": 150040,
+    "wins": 51127,
+    "win_rate": 34.1
+  },
+  "IMPATIENCE": {
+    "score": 97,
+    "elo": 1227.3,
+    "picks": 18844,
+    "wins": 9389,
+    "win_rate": 49.8
+  },
+  "DRAIN_POWER": {
+    "score": 31,
+    "elo": 1492.5,
+    "picks": 108653,
+    "wins": 32555,
+    "win_rate": 30.0
+  },
+  "INFERNAL_BLADE": {
+    "score": 48,
+    "elo": 1620.9,
+    "picks": 92867,
+    "wins": 32638,
+    "win_rate": 35.1
+  },
+  "TERRAFORMING": {
+    "score": 50,
+    "elo": 1451.5,
+    "picks": 35676,
+    "wins": 12675,
+    "win_rate": 35.5
+  },
+  "INFINITE_BLADES": {
+    "score": 74,
+    "elo": 1688.9,
+    "picks": 160584,
+    "wins": 68664,
+    "win_rate": 42.8
+  },
+  "TRANSFIGURE": {
+    "score": 90,
+    "elo": 1758.3,
+    "picks": 57240,
+    "wins": 27290,
+    "win_rate": 47.7
+  },
+  "COORDINATE": {
+    "score": 90,
+    "elo": 1300.8,
+    "picks": 13035,
+    "wins": 6228,
+    "win_rate": 47.8
+  },
+  "SECRET_TECHNIQUE": {
+    "score": 100,
+    "elo": 1230.2,
+    "picks": 22702,
+    "wins": 14314,
+    "win_rate": 63.1
+  },
+  "ECHO_FORM": {
+    "score": 90,
+    "elo": 1992.6,
+    "picks": 94163,
+    "wins": 45003,
+    "win_rate": 47.8
+  },
+  "BEACON_OF_HOPE": {
+    "score": 100,
+    "elo": 1525.9,
+    "picks": 28612,
+    "wins": 20056,
+    "win_rate": 70.1
+  },
+  "PRIMAL_FORCE": {
+    "score": 50,
+    "elo": 1564.8,
+    "picks": 39067,
+    "wins": 13981,
+    "win_rate": 35.8
+  },
+  "BOOT_SEQUENCE": {
+    "score": 56,
+    "elo": 1739.3,
+    "picks": 111755,
+    "wins": 41761,
+    "win_rate": 37.4
+  },
+  "PUTREFY": {
+    "score": 77,
+    "elo": 1677.1,
+    "picks": 91822,
+    "wins": 40310,
+    "win_rate": 43.9
+  },
+  "TWIN_STRIKE": {
+    "score": 35,
+    "elo": 1510.3,
+    "picks": 132970,
+    "wins": 41296,
+    "win_rate": 31.1
+  },
+  "FLECHETTES": {
+    "score": 53,
+    "elo": 1441.8,
+    "picks": 47828,
+    "wins": 17512,
+    "win_rate": 36.6
+  },
+  "AGGRESSION": {
+    "score": 86,
+    "elo": 1710.4,
+    "picks": 56378,
+    "wins": 26258,
+    "win_rate": 46.6
+  },
+  "HEADBUTT": {
+    "score": 51,
+    "elo": 1508.1,
+    "picks": 145661,
+    "wins": 52368,
+    "win_rate": 36.0
+  },
+  "TUTOR": {
+    "score": 100,
+    "elo": 1686.9,
+    "picks": 5188,
+    "wins": 3131,
+    "win_rate": 60.4
+  },
+  "NULL": {
+    "score": 50,
+    "elo": 1530.7,
+    "picks": 58787,
+    "wins": 20933,
+    "win_rate": 35.6
+  },
+  "RAINBOW": {
+    "score": 57,
+    "elo": 1611.7,
+    "picks": 34801,
+    "wins": 13178,
+    "win_rate": 37.9
+  },
+  "PREPARED": {
+    "score": 62,
+    "elo": 1754.6,
+    "picks": 316580,
+    "wins": 124261,
+    "win_rate": 39.3
+  },
+  "SYNTHESIS": {
+    "score": 46,
+    "elo": 1436.0,
+    "picks": 39255,
+    "wins": 13559,
+    "win_rate": 34.5
+  },
+  "HAUNT": {
+    "score": 59,
+    "elo": 1591.1,
+    "picks": 82417,
+    "wins": 31669,
+    "win_rate": 38.4
+  },
+  "SHADOWMELD": {
+    "score": 80,
+    "elo": 1654.1,
+    "picks": 48440,
+    "wins": 21661,
+    "win_rate": 44.7
+  },
+  "EXPOSE": {
+    "score": 79,
+    "elo": 1765.4,
+    "picks": 152842,
+    "wins": 67962,
+    "win_rate": 44.5
+  },
+  "MIND_BLAST": {
+    "score": 77,
+    "elo": 1226.7,
+    "picks": 19144,
+    "wins": 8374,
+    "win_rate": 43.7
+  },
+  "ENSEMBLE": {
+    "score": 88,
+    "elo": 1636.4,
+    "picks": 3097,
+    "wins": 1462,
+    "win_rate": 47.2
+  },
+  "DEVOUR_LIFE": {
+    "score": 75,
+    "elo": 1715.6,
+    "picks": 47244,
+    "wins": 20403,
+    "win_rate": 43.2
+  },
+  "ASTRAL_PULSE": {
+    "score": 27,
+    "elo": 1496.9,
+    "picks": 129721,
+    "wins": 37334,
+    "win_rate": 28.8
+  },
+  "PROPHESIZE": {
+    "score": 88,
+    "elo": 1372.4,
+    "picks": 25132,
+    "wins": 11862,
+    "win_rate": 47.2
+  },
+  "BLOODLETTING": {
+    "score": 54,
+    "elo": 1682.6,
+    "picks": 279007,
+    "wins": 102510,
+    "win_rate": 36.7
+  },
+  "INTERCEPT": {
+    "score": 96,
+    "elo": 1209.9,
+    "picks": 8278,
+    "wins": 4098,
+    "win_rate": 49.5
+  },
+  "DOMINATE": {
+    "score": 73,
+    "elo": 1797.5,
+    "picks": 137613,
+    "wins": 58715,
+    "win_rate": 42.7
+  },
+  "STONE_ARMOR": {
+    "score": 60,
+    "elo": 1597.6,
+    "picks": 107568,
+    "wins": 41467,
+    "win_rate": 38.5
+  },
+  "ANOINTED": {
+    "score": 100,
+    "elo": 1070.5,
+    "picks": 7709,
+    "wins": 4952,
+    "win_rate": 64.2
+  },
+  "ADAPTIVE_STRIKE": {
+    "score": 57,
+    "elo": 1644.3,
+    "picks": 39484,
+    "wins": 14956,
+    "win_rate": 37.9
+  },
+  "STOMP": {
+    "score": 37,
+    "elo": 1584.3,
+    "picks": 86132,
+    "wins": 27349,
+    "win_rate": 31.8
+  },
+  "ARMAMENTS": {
+    "score": 41,
+    "elo": 1574.4,
+    "picks": 223036,
+    "wins": 73674,
+    "win_rate": 33.0
+  },
+  "DEATHBRINGER": {
+    "score": 54,
+    "elo": 1719.8,
+    "picks": 106582,
+    "wins": 39300,
+    "win_rate": 36.9
+  },
+  "ANTICIPATE": {
+    "score": 48,
+    "elo": 1464.8,
+    "picks": 117234,
+    "wins": 41195,
+    "win_rate": 35.1
+  },
+  "NOXIOUS_FUMES": {
+    "score": 59,
+    "elo": 1717.6,
+    "picks": 173382,
+    "wins": 66626,
+    "win_rate": 38.4
+  },
+  "PYRE": {
+    "score": 80,
+    "elo": 1903.1,
+    "picks": 109395,
+    "wins": 49001,
+    "win_rate": 44.8
+  },
+  "CRIMSON_MANTLE": {
+    "score": 95,
+    "elo": 1807.9,
+    "picks": 77384,
+    "wins": 37992,
+    "win_rate": 49.1
+  },
+  "CLAW": {
+    "score": 30,
+    "elo": 1665.7,
+    "picks": 148743,
+    "wins": 44283,
+    "win_rate": 29.8
+  },
+  "SENTRY_MODE": {
+    "score": 77,
+    "elo": 1717.8,
+    "picks": 48555,
+    "wins": 21321,
+    "win_rate": 43.9
+  },
+  "SPINNER": {
+    "score": 67,
+    "elo": 1771.4,
+    "picks": 55862,
+    "wins": 22707,
+    "win_rate": 40.6
+  },
+  "BEGONE": {
+    "score": 51,
+    "elo": 1548.1,
+    "picks": 115413,
+    "wins": 41686,
+    "win_rate": 36.1
+  },
+  "BLIGHT_STRIKE": {
+    "score": 28,
+    "elo": 1483.9,
+    "picks": 95541,
+    "wins": 27740,
+    "win_rate": 29.0
+  },
+  "THE_HUNT": {
+    "score": 57,
+    "elo": 1576.0,
+    "picks": 42729,
+    "wins": 16139,
+    "win_rate": 37.8
+  },
+  "PANIC_BUTTON": {
+    "score": 88,
+    "elo": 1108.4,
+    "picks": 12205,
+    "wins": 5744,
+    "win_rate": 47.1
+  },
+  "RAGE": {
+    "score": 51,
+    "elo": 1674.5,
+    "picks": 126113,
+    "wins": 45177,
+    "win_rate": 35.8
+  },
+  "COMPACT": {
+    "score": 59,
+    "elo": 1696.4,
+    "picks": 93103,
+    "wins": 35668,
+    "win_rate": 38.3
+  },
+  "JACK_OF_ALL_TRADES": {
+    "score": 77,
+    "elo": 1294.8,
+    "picks": 25225,
+    "wins": 11020,
+    "win_rate": 43.7
+  },
+  "DEADLY_POISON": {
+    "score": 38,
+    "elo": 1547.1,
+    "picks": 149556,
+    "wins": 47899,
+    "win_rate": 32.0
+  },
+  "ONE_FOR_ALL": {
+    "score": 100,
+    "elo": 1772.7,
+    "picks": 6418,
+    "wins": 3859,
+    "win_rate": 60.1
+  },
+  "FURNACE": {
+    "score": 54,
+    "elo": 1660.2,
+    "picks": 106132,
+    "wins": 39195,
+    "win_rate": 36.9
+  },
+  "MY_SHINIES": {
+    "score": 100,
+    "elo": 834.1,
+    "picks": 1864,
+    "wins": 1108,
+    "win_rate": 59.4
+  },
+  "MASTER_PLANNER": {
+    "score": 79,
+    "elo": 1689.5,
+    "picks": 45892,
+    "wins": 20329,
+    "win_rate": 44.3
+  },
+  "FEAR": {
+    "score": 48,
+    "elo": 1505.9,
+    "picks": 114867,
+    "wins": 40365,
+    "win_rate": 35.1
+  },
+  "MIRAGE": {
+    "score": 68,
+    "elo": 1529.6,
+    "picks": 60536,
+    "wins": 24855,
+    "win_rate": 41.1
+  },
+  "SNAKEBITE": {
+    "score": 41,
+    "elo": 1502.4,
+    "picks": 129146,
+    "wins": 42550,
+    "win_rate": 32.9
+  },
+  "FIEND_FIRE": {
+    "score": 81,
+    "elo": 1601.0,
+    "picks": 43576,
+    "wins": 19604,
+    "win_rate": 45.0
+  },
+  "THE_SCYTHE": {
+    "score": 55,
+    "elo": 1615.5,
+    "picks": 39260,
+    "wins": 14612,
+    "win_rate": 37.2
+  },
+  "CONQUEROR": {
+    "score": 57,
+    "elo": 1646.8,
+    "picks": 79248,
+    "wins": 29981,
+    "win_rate": 37.8
+  },
+  "OUTBREAK": {
+    "score": 58,
+    "elo": 1571.7,
+    "picks": 88037,
+    "wins": 33586,
+    "win_rate": 38.1
+  },
+  "PATTER": {
+    "score": 49,
+    "elo": 1557.1,
+    "picks": 100293,
+    "wins": 35342,
+    "win_rate": 35.2
+  },
+  "KINGLY_KICK": {
+    "score": 32,
+    "elo": 1464.2,
+    "picks": 42001,
+    "wins": 12709,
+    "win_rate": 30.3
+  },
+  "LEGION_OF_BONE": {
+    "score": 100,
+    "elo": 1647.4,
+    "picks": 38235,
+    "wins": 20925,
+    "win_rate": 54.7
+  },
+  "REFINE_BLADE": {
+    "score": 44,
+    "elo": 1587.0,
+    "picks": 154891,
+    "wins": 52244,
+    "win_rate": 33.7
+  },
+  "ACCURACY": {
+    "score": 78,
+    "elo": 1752.1,
+    "picks": 187492,
+    "wins": 82694,
+    "win_rate": 44.1
+  },
+  "CORROSIVE_WAVE": {
+    "score": 85,
+    "elo": 1676.6,
+    "picks": 51005,
+    "wins": 23527,
+    "win_rate": 46.1
+  },
+  "JUGGERNAUT": {
+    "score": 73,
+    "elo": 1660.1,
+    "picks": 45643,
+    "wins": 19373,
+    "win_rate": 42.4
+  },
+  "PHOTON_CUT": {
+    "score": 46,
+    "elo": 1416.2,
+    "picks": 78959,
+    "wins": 27173,
+    "win_rate": 34.4
+  },
+  "THE_SMITH": {
+    "score": 73,
+    "elo": 1743.8,
+    "picks": 58254,
+    "wins": 24876,
+    "win_rate": 42.7
+  },
+  "SIDESTEP": {
+    "score": 72,
+    "elo": 1735.9,
+    "picks": 29318,
+    "wins": 12372,
+    "win_rate": 42.2
+  },
+  "RAMPAGE": {
+    "score": 29,
+    "elo": 1542.8,
+    "picks": 70868,
+    "wins": 20849,
+    "win_rate": 29.4
+  },
+  "STOKE": {
+    "score": 93,
+    "elo": 1662.9,
+    "picks": 51700,
+    "wins": 25069,
+    "win_rate": 48.5
+  },
+  "COSMIC_INDIFFERENCE": {
+    "score": 60,
+    "elo": 1611.6,
+    "picks": 177868,
+    "wins": 68787,
+    "win_rate": 38.7
+  },
+  "I_AM_INVINCIBLE": {
+    "score": 76,
+    "elo": 1658.2,
+    "picks": 41709,
+    "wins": 18088,
+    "win_rate": 43.4
+  },
+  "SHINING_STRIKE": {
+    "score": 49,
+    "elo": 1636.8,
+    "picks": 90719,
+    "wins": 32038,
+    "win_rate": 35.3
+  },
+  "MAKE_IT_SO": {
+    "score": 88,
+    "elo": 1703.2,
+    "picks": 46404,
+    "wins": 21844,
+    "win_rate": 47.1
+  },
+  "DASH": {
+    "score": 44,
+    "elo": 1536.8,
+    "picks": 71332,
+    "wins": 24059,
+    "win_rate": 33.7
+  },
+  "FEEL_NO_PAIN": {
+    "score": 78,
+    "elo": 1564.3,
+    "picks": 97576,
+    "wins": 43062,
+    "win_rate": 44.1
+  },
+  "TEAR_ASUNDER": {
+    "score": 83,
+    "elo": 1649.8,
+    "picks": 37978,
+    "wins": 17279,
+    "win_rate": 45.5
+  },
+  "TYRANNY": {
+    "score": 100,
+    "elo": 1683.2,
+    "picks": 40714,
+    "wins": 21241,
+    "win_rate": 52.2
+  },
+  "HAMMER_TIME": {
+    "score": 100,
+    "elo": 1707.1,
+    "picks": 21996,
+    "wins": 12037,
+    "win_rate": 54.7
+  },
+  "ENERGY_SURGE": {
+    "score": 95,
+    "elo": 1859.0,
+    "picks": 61141,
+    "wins": 30132,
+    "win_rate": 49.3
+  },
+  "BLADE_OF_INK": {
+    "score": 100,
+    "elo": 1832.6,
+    "picks": 63988,
+    "wins": 33689,
+    "win_rate": 52.6
+  },
+  "FLAK_CANNON": {
+    "score": 85,
+    "elo": 1728.1,
+    "picks": 43128,
+    "wins": 19939,
+    "win_rate": 46.2
+  },
+  "SPOILS_OF_BATTLE": {
+    "score": 51,
+    "elo": 1528.1,
+    "picks": 115430,
+    "wins": 41452,
+    "win_rate": 35.9
+  },
+  "HAVOC": {
+    "score": 54,
+    "elo": 1339.8,
+    "picks": 67579,
+    "wins": 24989,
+    "win_rate": 37.0
+  },
+  "FLAME_BARRIER": {
+    "score": 50,
+    "elo": 1688.6,
+    "picks": 131600,
+    "wins": 46775,
+    "win_rate": 35.5
+  },
+  "PARRY": {
+    "score": 59,
+    "elo": 1602.4,
+    "picks": 90164,
+    "wins": 34561,
+    "win_rate": 38.3
+  },
+  "SIGNAL_BOOST": {
+    "score": 81,
+    "elo": 1778.4,
+    "picks": 59326,
+    "wins": 26649,
+    "win_rate": 44.9
+  },
+  "FLATTEN": {
+    "score": 35,
+    "elo": 1555.2,
+    "picks": 127274,
+    "wins": 39509,
+    "win_rate": 31.0
+  },
+  "QUASAR": {
+    "score": 65,
+    "elo": 1558.2,
+    "picks": 58328,
+    "wins": 23447,
+    "win_rate": 40.2
+  },
+  "RESONANCE": {
+    "score": 57,
+    "elo": 1515.1,
+    "picks": 48210,
+    "wins": 18277,
+    "win_rate": 37.9
+  },
+  "GENETIC_ALGORITHM": {
+    "score": 62,
+    "elo": 1700.7,
+    "picks": 48857,
+    "wins": 19225,
+    "win_rate": 39.3
+  },
+  "HAZE": {
+    "score": 53,
+    "elo": 1644.7,
+    "picks": 98587,
+    "wins": 35998,
+    "win_rate": 36.5
+  },
+  "DAGGER_SPRAY": {
+    "score": 24,
+    "elo": 1457.2,
+    "picks": 118753,
+    "wins": 33213,
+    "win_rate": 28.0
+  },
+  "SPITE": {
+    "score": 54,
+    "elo": 1494.9,
+    "picks": 57382,
+    "wins": 21109,
+    "win_rate": 36.8
+  },
+  "ALL_FOR_ONE": {
+    "score": 91,
+    "elo": 1741.2,
+    "picks": 53735,
+    "wins": 25784,
+    "win_rate": 48.0
+  },
+  "PINPOINT": {
+    "score": 51,
+    "elo": 1482.5,
+    "picks": 56060,
+    "wins": 20132,
+    "win_rate": 35.9
+  },
+  "TRUE_GRIT": {
+    "score": 52,
+    "elo": 1513.4,
+    "picks": 166856,
+    "wins": 60498,
+    "win_rate": 36.3
+  },
+  "REFRACT": {
+    "score": 31,
+    "elo": 1496.4,
+    "picks": 53814,
+    "wins": 16187,
+    "win_rate": 30.1
+  },
+  "HANG": {
+    "score": 75,
+    "elo": 1732.0,
+    "picks": 50590,
+    "wins": 21864,
+    "win_rate": 43.2
+  },
+  "GLIMMER": {
+    "score": 80,
+    "elo": 1526.7,
+    "picks": 50415,
+    "wins": 22560,
+    "win_rate": 44.7
+  },
+  "DEMONIC_SHIELD": {
+    "score": 100,
+    "elo": 1585.1,
+    "picks": 37186,
+    "wins": 19120,
+    "win_rate": 51.4
+  },
+  "RADIATE": {
+    "score": 63,
+    "elo": 1576.1,
+    "picks": 70054,
+    "wins": 27672,
+    "win_rate": 39.5
+  },
+  "COMPILE_DRIVER": {
+    "score": 58,
+    "elo": 1423.4,
+    "picks": 76517,
+    "wins": 29090,
+    "win_rate": 38.0
+  },
+  "LARGESSE": {
+    "score": 99,
+    "elo": 1593.8,
+    "picks": 29212,
+    "wins": 14756,
+    "win_rate": 50.5
+  },
+  "SMOKESTACK": {
+    "score": 52,
+    "elo": 1564.9,
+    "picks": 58400,
+    "wins": 21240,
+    "win_rate": 36.4
+  },
+  "COLD_SNAP": {
+    "score": 34,
+    "elo": 1540.5,
+    "picks": 129086,
+    "wins": 39709,
+    "win_rate": 30.8
+  },
+  "PARTICLE_WALL": {
+    "score": 65,
+    "elo": 1670.8,
+    "picks": 93826,
+    "wins": 37735,
+    "win_rate": 40.2
+  },
+  "POKE": {
+    "score": 35,
+    "elo": 1555.9,
+    "picks": 131253,
+    "wins": 40864,
+    "win_rate": 31.1
+  },
+  "FLICK_FLACK": {
+    "score": 33,
+    "elo": 1496.8,
+    "picks": 139426,
+    "wins": 42494,
+    "win_rate": 30.5
+  },
+  "GROWTH": {
+    "score": 54,
+    "elo": 1486.6,
+    "picks": 5074,
+    "wins": 1878,
+    "win_rate": 37.0
+  },
+  "CAPACITOR": {
+    "score": 49,
+    "elo": 1753.1,
+    "picks": 145646,
+    "wins": 51712,
+    "win_rate": 35.5
+  },
+  "LOOP": {
+    "score": 46,
+    "elo": 1682.2,
+    "picks": 108908,
+    "wins": 37400,
+    "win_rate": 34.3
+  },
+  "MELANCHOLY": {
+    "score": 49,
+    "elo": 1492.9,
+    "picks": 43808,
+    "wins": 15515,
+    "win_rate": 35.4
+  },
+  "FIGHT_THROUGH": {
+    "score": 58,
+    "elo": 1611.8,
+    "picks": 66246,
+    "wins": 25233,
+    "win_rate": 38.1
+  },
+  "PREDATOR": {
+    "score": 40,
+    "elo": 1339.6,
+    "picks": 53854,
+    "wins": 17590,
+    "win_rate": 32.7
+  },
+  "SCAVENGE": {
+    "score": 60,
+    "elo": 1607.2,
+    "picks": 50326,
+    "wins": 19416,
+    "win_rate": 38.6
+  },
+  "BLADE_SYMPHONY": {
+    "score": 100,
+    "elo": 1683.0,
+    "picks": 13233,
+    "wins": 7863,
+    "win_rate": 59.4
+  },
+  "EVIL_EYE": {
+    "score": 61,
+    "elo": 1599.1,
+    "picks": 89607,
+    "wins": 34985,
+    "win_rate": 39.0
+  },
+  "MEMENTO_MORI": {
+    "score": 52,
+    "elo": 1401.0,
+    "picks": 38952,
+    "wins": 14081,
+    "win_rate": 36.1
+  },
+  "CLOAK_OF_STARS": {
+    "score": 48,
+    "elo": 1575.9,
+    "picks": 163571,
+    "wins": 57543,
+    "win_rate": 35.2
+  },
+  "FEED": {
+    "score": 56,
+    "elo": 1656.4,
+    "picks": 54226,
+    "wins": 20245,
+    "win_rate": 37.3
+  },
+  "UNDERWORLD": {
+    "score": 100,
+    "elo": 1634.5,
+    "picks": 9870,
+    "wins": 5525,
+    "win_rate": 56.0
+  },
+  "BLAZE": {
+    "score": 100,
+    "elo": 1581.8,
+    "picks": 10266,
+    "wins": 5671,
+    "win_rate": 55.2
+  },
+  "HAILSTORM": {
+    "score": 52,
+    "elo": 1573.8,
+    "picks": 74010,
+    "wins": 26793,
+    "win_rate": 36.2
+  },
+  "BANSHEES_CRY": {
+    "score": 97,
+    "elo": 1652.1,
+    "picks": 27666,
+    "wins": 13804,
+    "win_rate": 49.9
+  },
+  "SPIRIT_OF_ASH": {
+    "score": 90,
+    "elo": 1635.1,
+    "picks": 35279,
+    "wins": 16813,
+    "win_rate": 47.7
+  },
+  "HIBERNATE": {
+    "score": 100,
+    "elo": 1751.8,
+    "picks": 12455,
+    "wins": 6975,
+    "win_rate": 56.0
+  },
+  "HEAVENLY_DRILL": {
+    "score": 87,
+    "elo": 1640.1,
+    "picks": 27181,
+    "wins": 12699,
+    "win_rate": 46.7
+  },
+  "MULTI_CAST": {
+    "score": 58,
+    "elo": 1582.4,
+    "picks": 31017,
+    "wins": 11839,
+    "win_rate": 38.2
+  },
+  "SNAP": {
+    "score": 45,
+    "elo": 1488.0,
+    "picks": 109497,
+    "wins": 37461,
+    "win_rate": 34.2
+  },
+  "KNOCKOUT_BLOW": {
+    "score": 28,
+    "elo": 1445.4,
+    "picks": 40222,
+    "wins": 11737,
+    "win_rate": 29.2
+  },
+  "MELODIC_SHOT": {
+    "score": 77,
+    "elo": 1740.8,
+    "picks": 11811,
+    "wins": 5160,
+    "win_rate": 43.7
+  },
+  "PLOT": {
+    "score": 100,
+    "elo": 1618.8,
+    "picks": 8779,
+    "wins": 5292,
+    "win_rate": 60.3
+  },
+  "GUIDING_STAR": {
+    "score": 50,
+    "elo": 1435.4,
+    "picks": 90527,
+    "wins": 32300,
+    "win_rate": 35.7
+  },
+  "WAH_TOUCH": {
+    "score": 45,
+    "elo": 1601.0,
+    "picks": 23538,
+    "wins": 8076,
+    "win_rate": 34.3
+  },
+  "WAH_SWEEP": {
+    "score": 24,
+    "elo": 1483.6,
+    "picks": 23416,
+    "wins": 6504,
+    "win_rate": 27.8
+  },
+  "CONSTELLATION": {
+    "score": 100,
+    "elo": 1607.5,
+    "picks": 8526,
+    "wins": 4478,
+    "win_rate": 52.5
+  },
+  "CHO_FIRM": {
+    "score": 43,
+    "elo": 1662.1,
+    "picks": 46558,
+    "wins": 15591,
+    "win_rate": 33.5
+  },
+  "RAIN_SHOT": {
+    "score": 18,
+    "elo": 1530.5,
+    "picks": 30379,
+    "wins": 7950,
+    "win_rate": 26.2
+  },
+  "SQUEEZE": {
+    "score": 77,
+    "elo": 1651.3,
+    "picks": 41391,
+    "wins": 18135,
+    "win_rate": 43.8
+  },
+  "MYTHIC_FORM": {
+    "score": 97,
+    "elo": 1988.4,
+    "picks": 18863,
+    "wins": 9403,
+    "win_rate": 49.8
+  },
+  "WAH_BLAST": {
+    "score": 48,
+    "elo": 1631.7,
+    "picks": 16898,
+    "wins": 5907,
+    "win_rate": 35.0
+  },
+  "CHO_READY": {
+    "score": 38,
+    "elo": 1701.7,
+    "picks": 51097,
+    "wins": 16447,
+    "win_rate": 32.2
+  },
+  "RATTLE": {
+    "score": 46,
+    "elo": 1539.8,
+    "picks": 55126,
+    "wins": 19035,
+    "win_rate": 34.5
+  },
+  "SOULBOUND": {
+    "score": 100,
+    "elo": 1607.6,
+    "picks": 11128,
+    "wins": 5884,
+    "win_rate": 52.9
+  },
+  "TUNE": {
+    "score": 54,
+    "elo": 1467.7,
+    "picks": 11754,
+    "wins": 4328,
+    "win_rate": 36.8
+  },
+  "KI_VERSE": {
+    "score": 70,
+    "elo": 1684.7,
+    "picks": 5782,
+    "wins": 2414,
+    "win_rate": 41.8
+  },
+  "WAH_HAMMER": {
+    "score": 32,
+    "elo": 1555.3,
+    "picks": 31565,
+    "wins": 9512,
+    "win_rate": 30.1
+  },
+  "COMPOST": {
+    "score": 56,
+    "elo": 1565.1,
+    "picks": 6827,
+    "wins": 2551,
+    "win_rate": 37.4
+  },
+  "SYNCHRONIZE": {
+    "score": 50,
+    "elo": 1524.1,
+    "picks": 48135,
+    "wins": 17176,
+    "win_rate": 35.7
+  },
+  "JEST": {
+    "score": 38,
+    "elo": 1409.6,
+    "picks": 16723,
+    "wins": 5386,
+    "win_rate": 32.2
+  },
+  "ENRAPTURE": {
+    "score": 54,
+    "elo": 1463.0,
+    "picks": 3232,
+    "wins": 1196,
+    "win_rate": 37.0
+  },
+  "CHO_LIMBS": {
+    "score": 62,
+    "elo": 1685.0,
+    "picks": 12423,
+    "wins": 4892,
+    "win_rate": 39.4
+  },
+  "REPEAT_SHOT": {
+    "score": 84,
+    "elo": 1761.2,
+    "picks": 12749,
+    "wins": 5859,
+    "win_rate": 46.0
+  },
+  "STEADY_CADENCE": {
+    "score": 61,
+    "elo": 1428.9,
+    "picks": 6884,
+    "wins": 2683,
+    "win_rate": 39.0
+  },
+  "WAH_SYMPHONY": {
+    "score": 93,
+    "elo": 1799.7,
+    "picks": 13198,
+    "wins": 6433,
+    "win_rate": 48.7
+  },
+  "BOW_SMACK": {
+    "score": 23,
+    "elo": 1511.7,
+    "picks": 25623,
+    "wins": 7022,
+    "win_rate": 27.4
+  },
+  "BRIGHTEN_UP": {
+    "score": 82,
+    "elo": 1709.8,
+    "picks": 9836,
+    "wins": 4447,
+    "win_rate": 45.2
+  },
+  "DISLIKE_YOU": {
+    "score": 44,
+    "elo": 1579.7,
+    "picks": 13194,
+    "wins": 4473,
+    "win_rate": 33.9
+  },
+  "WREST": {
+    "score": 49,
+    "elo": 1655.7,
+    "picks": 18751,
+    "wins": 6627,
+    "win_rate": 35.3
+  },
+  "SONG_PATH": {
+    "score": 58,
+    "elo": 1619.2,
+    "picks": 20468,
+    "wins": 7823,
+    "win_rate": 38.2
+  }
+}
