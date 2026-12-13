@@ -19,7 +19,7 @@ This repository contains the data, Python code, and visualizations for an end-to
 ## Key Findings
 * **Character Identity Shapes Resource Math:** Regent (8.52 mean DPE) and Necrobinder (7.82 mean DPE) lead in raw positive-cost damage efficiency, while Ironclad leads in upfront defense (6.69 mean BPE). Silent and Defect trade positive-cost base stats for 0-cost scaling, Poison scaling, and Orb/card-scaling engines.
 * **No Universal Energy Scaling:** All five characters converge around 7–8.5 median base damage at 1 Energy. Multiple linear regression (scaled to a 0-cost Common Ironclad baseline of 4.79 damage) shows that +1 Energy adds +3.50 base damage on average, while keywords like Exhaust (-1.91) and Debuffs/Powers (-0.66) impose a measurable stat tax (R² = 0.254).
-* **Synergy Beats Raw Upfront Stats:** Upfront Damage per Energy has a statistically significant negative correlation with winning runs (`r = -0.223`, `p = 0.0189`). High-DPE cards often carry harsh penalties or fall off in late acts, whereas Powers (43.14% mean win rate) and cards with lots of synergies more consistently win.
+* **Synergy Beats Raw Upfront Stats:** Upfront Damage per Energy has a statistically significant negative correlation with winning runs (r = -0.223, p = 0.0189). High-DPE cards often carry harsh penalties or fall off in late acts, whereas Powers (43.14% mean win rate) and cards with lots of synergies more consistently win.
 
 ---
 
