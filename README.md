@@ -2,7 +2,7 @@
 
 **Author:** Laura Jensen  
 **Date:** December 14, 2026  
-**Links:** [Open in Google Colab](https://colab.research.google.com/drive/1U9eImmSJ-If0Y0TF5M72-ZF6Bv-w2TCI?usp=sharing) | [Read the Project Webpage](YOUR-WEBSITE-LINK)
+**Links:** [Open in Google Colab](https://colab.research.google.com/drive/1U9eImmSJ-If0Y0TF5M72-ZF6Bv-w2TCI?usp=sharing) | [Read the Project Webpage](https://lauravjensen.github.io/sts2-balance/)
 
 ## Project Overview
 This repository contains the data, Python code, and visualizations for an end-to-end data science analysis of ***Slay the Spire 2*** (`v0.111.1`, Main Branch). By merging base card attributes with community run telemetry across over a million submitted runs from [Spire Codex](https://spire-codex.com), this project examines how the game's core resource of Energy translates into numerical output (damage and block) across playable characters, and whether mathematically efficient cards actually lead to higher win rates.
