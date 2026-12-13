@@ -17,21 +17,6 @@ This repository contains the data, Python code, and visualizations for an end-to
 * **No Universal Energy Scaling:** All five characters converge around 7–8.5 median base damage at 1 Energy. Multiple linear regression (scaled to a 0-cost Common Ironclad baseline of 4.79 damage) shows that +1 Energy adds +3.50 base damage on average, while keywords like Exhaust (-1.91) and Debuffs/Powers (-0.66) impose a measurable stat tax (R² = 0.254).
 * **Synergy Beats Raw Upfront Stats:** Upfront Damage per Energy has a statistically significant negative correlation with winning runs (r = -0.223, p = 0.0189). High-DPE cards often carry harsh penalties or fall off in late acts, whereas Powers (43.14% mean win rate) and cards with lots of synergies more consistently win.
 
-## Repository Structure
-
-```text
-├── STS2_analysis.ipynb                # Main Google Colab analysis & narrative notebook
-├── data/
-│   ├── cards_raw.json                 # Raw static card definitions (/api/cards, pulled Dec 8, 2026)
-│   └── card_scores_raw.json           # Raw community win-rate & Elo telemetry (/api/runs/scores/cards)
-├── figures/
-│   ├── q1_character_efficiency.png    # DPE & BPE boxplots across characters
-│   ├── q2_energy_scaling_curve.png    # Median damage scaling across 0, 1, 2, and 3+ cost tiers
-│   ├── q2_feature_impacts.png         # Linear regression feature coefficient bar chart
-│   └── q3_efficiency_vs_winrate.png   # DPE & BPE vs. community win-rate scatter plots
-└── README.md
-```
-
 ## How to Reproduce
 1. Clone this repository or open `STS2_analysis_FINAL.ipynb` directly in [Google Colab](https://colab.research.google.com).
 2. Ensure `cards_raw.json` and `card_scores_raw.json` are in the working directory (the notebook will automatically load from these local JSON snapshots if present, or fetch fresh data from the Spire Codex API).
