@@ -33,10 +33,11 @@ This repository contains the data, Python code, and visualizations for an end-to
 ```
 
 ## How to Reproduce
-1. Clone this repository or open `STS2_analysis.ipynb` directly in [Google Colab](https://colab.research.google.com).
+1. Clone this repository or open `STS2_analysis_FINAL.ipynb` directly in [Google Colab](https://colab.research.google.com).
 2. Ensure `cards_raw.json` and `card_scores_raw.json` are in the working directory (the notebook will automatically load from these local JSON snapshots if present, or fetch fresh data from the Spire Codex API).
 3. Run all cells from top to bottom (`Runtime > Run all`). Required Python libraries (`pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`, `scikit-learn`, `scipy`) come pre-installed in Google Colab.
 
 ## Data Sources & Credits
-* **Data:** [Spire Codex](https://spire-codex.com) & [Spire Codex Developer API](https://spire-codex.com)
+* **Data:** [Spire Codex](https://spire-codex.com) & [Spire Codex Developer API](https://spire-codex.com/docs)
 * **Tools & Documentation:** [Plotly Express](https://plotly.com), [Scikit-Learn](https://scikit-learn.org), [SciPy](https://scipy.org)
+* **My Friend:** HTML help
