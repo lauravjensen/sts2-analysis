@@ -11,15 +11,15 @@ This repository contains the data, Python code, and visualizations for an end-to
 
 ### Research Questions
 1. **How does energy cost translate into numerical output across characters?** Comparing Damage per Energy (DPE), Block per Energy (BPE), and 0-cost card distributions across Ironclad, Silent, Defect, Regent, and Necrobinder.
-2. **Are there diminishing returns on higher-cost cards, or is the increase proportional?** Modeling raw damage across energy cost tiers and fitting a Multiple Linear Regression model (`scikit-learn`) to isolate the value of `+1 Energy` while controlling for character, rarity, and secondary utility keywords.
-3. **Do mathematically efficient cards actually win more runs?** Testing statistical correlations (`scipy.stats.pearsonr`) between upfront card efficiency (`DPE`/`BPE`) and community win rates.
+2. **Are there diminishing returns on higher-cost cards, or is the increase proportional?** Modeling raw damage across energy cost tiers and fitting a Multiple Linear Regression model (`scikit-learn`) to isolate the value of +1 Energy while controlling for character, rarity, and secondary utility keywords.
+3. **Do mathematically efficient cards actually win more runs?** Testing statistical correlations (`scipy.stats.pearsonr`) between upfront card efficiency (DPE/BPE) and community win rates.
 
 ---
 
 ## Key Findings
-* **Character Identity Shapes Resource Math:** **Regent** (`8.52` mean DPE) and **Necrobinder** (`7.82` mean DPE) lead in raw positive-cost damage efficiency, while **Ironclad** leads in upfront defense (`6.69` mean BPE). **Silent** and **Defect** trade positive-cost base stats for 0-cost tempo, Poison scaling, and Orb/card-scaling engines.
-* **No Universal "Energy Tax":** All five characters converge around `~7–8.5` median base damage at 1 Energy. Multiple linear regression (anchored to a 0-cost Common Ironclad baseline of `4.79` damage) shows that `+1 Energy` adds `+3.50` base damage on average, while keywords like `Exhaust` (`-1.91`) and `Debuffs/Powers` (`-0.66`) impose a measurable stat tax (`R² = 0.254`).
-* **Synergy Beats Raw Upfront Stats:** Upfront Damage per Energy has a statistically significant **negative correlation** with winning runs (`r = -0.223`, `p = 0.0189`). High-DPE "stat traps" often carry harsh penalties or fall off in late acts, whereas **Powers** (`43.14%` mean win rate) and **Synergy Engines** consistently drive victories.
+* **Character Identity Shapes Resource Math:** Regent (8.52 mean DPE) and Necrobinder (7.82 mean DPE) lead in raw positive-cost damage efficiency, while Ironclad leads in upfront defense (6.69 mean BPE). Silent and Defect trade positive-cost base stats for 0-cost scaling, Poison scaling, and Orb/card-scaling engines.
+* **No Universal Energy Scaling:** All five characters converge around 7–8.5 median base damage at 1 Energy. Multiple linear regression (scaled to a 0-cost Common Ironclad baseline of 4.79 damage) shows that +1 Energy adds +3.50 base damage on average, while keywords like Exhaust (-1.91) and Debuffs/Powers (-0.66) impose a measurable stat tax (R² = 0.254).
+* **Synergy Beats Raw Upfront Stats:** Upfront Damage per Energy has a statistically significant negative correlation with winning runs (`r = -0.223`, `p = 0.0189`). High-DPE cards often carry harsh penalties or fall off in late acts, whereas Powers (43.14% mean win rate) and cards with lots of synergies more consistently win.
 
 ---
 
@@ -41,7 +41,7 @@ This repository contains the data, Python code, and visualizations for an end-to
 ---
 
 ## How to Reproduce
-1. Clone this repository or open `STS2_analysis.ipynb` directly in [Google Colab](https://google.com).
+1. Clone this repository or open `STS2_analysis.ipynb` directly in [Google Colab](https://colab.research.google.com).
 2. Ensure `cards_raw.json` and `card_scores_raw.json` are in the working directory (the notebook will automatically load from these local JSON snapshots if present, or fetch fresh data from the Spire Codex API).
 3. Run all cells from top to bottom (`Runtime > Run all`). Required Python libraries (`pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`, `scikit-learn`, `scipy`) come pre-installed in Google Colab.
 
